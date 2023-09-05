@@ -1,9 +1,9 @@
-## Install
-### From Install Page
+# Install Instructions
+## From Install Page
 Use the [GitHub](https://therealfalsereality.github.io/aquapi/) pages to install software onto your AquaPi device via USB.  
-### From Releases
+## From Releases
 Use [Releases](https://github.com/TheRealFalseReality/aquapi/releases) for a .bin and install via [ESPHome Web](https://web.esphome.io/).  
-### From Source
+## From Source
 1. Copy the contents of `aquapi_config.yaml` into ESPHome instance after adding an esp32 device named `AquaPi` (recommended). 
 2. Remove the following lines:
 
@@ -18,7 +18,7 @@ dashboard_import:
 ```
 Using source code, you can also customize anything and add your own sensors! Make it your own!
 
-### YAML Method
+## YAML Method
 Copy the following code. Replace your exising yaml code for your ESP32 device, while keeping your wifi secrets and encrytion key it added when creating the deivce 
 ```
 substitutions:
