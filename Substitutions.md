@@ -1,5 +1,4 @@
-# Notable Substitutions
-## Customize Your Device
+# Customize Your Device
 ```
 substitutions:
   # Logger Level
