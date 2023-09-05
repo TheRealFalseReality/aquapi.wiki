@@ -1,5 +1,5 @@
-## Setup AquaPi
-### Home Assistant
+# Setup Instructions
+## Home Assistant
 1. Install and power on the Home Assistant device. Connect it via an ethernet cable.  
 
 2. Navigate to the following URL, via your favorite browser:  
@@ -47,7 +47,7 @@ Click on it, follow the promts and enter your Wifi credentials, and click `Insta
 | ![Screenshot_20230813-144723](https://github.com/TheRealFalseReality/aquapi/assets/106857076/28256b8a-faba-4a17-b9ff-9a5dd1e0b00d) | ![Screenshot_20230813-153752](https://github.com/TheRealFalseReality/aquapi/assets/106857076/e5e198d8-a33e-4942-9cae-be37ee645611) |
  | ------------- | ------------- |
  
-### Update
+## Update
 Update AquaPi Firmware by Using ESPHome, clicking on the 3-dots under your device, and choosing `Install`. It will pull the latest code from the GitHub respository.
 
 **NOTE: Depending on your Wifi congestion, you may need to put your device in Safe Mode by using the `Restart in Safe Mode` button in the device's configuration.**
@@ -62,7 +62,7 @@ Update AquaPi Firmware by Using ESPHome, clicking on the 3-dots under your devic
 | ![Screenshot_20230813-153815](https://github.com/TheRealFalseReality/aquapi/assets/106857076/283b61cc-f258-4176-a053-40e5f810265f) | ![Screenshot_20230813-153825](https://github.com/TheRealFalseReality/aquapi/assets/106857076/7bbd24eb-9d98-49c4-bcac-8dca8e74e37e) |
  | ------------- | ------------- |
 
-### Web Server
+## Web Server
 Alternatively, after connecting to Wifi, you can access the AquaPi web server without Home Assistant by navigating to: 
 ```
 <hostname>.local/
