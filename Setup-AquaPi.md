@@ -13,6 +13,7 @@ homeassistant.local:8123
 | ![username](https://github.com/TheRealFalseReality/aquapi/assets/106857076/c42062c5-d0c5-4e4d-89ad-f71d497d9d68) | ![onboarding_devices](https://github.com/TheRealFalseReality/aquapi/assets/106857076/920ac524-c631-43a3-abe0-94bcece49be9) |
 | ------------- | ------------- |
 
+### Connect AquaPi to Wifi
 4. Power on the AquaPi and connect to Wifi:   
 On your Phone, connect to the Wifi Network `aquapi-xxxxxx`  
 *Note the name of the wifi, it macthes your devices name*  
