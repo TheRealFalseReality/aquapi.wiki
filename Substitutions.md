@@ -1,4 +1,6 @@
 # Customize Your Device
+You can alter these substitutions when using ESPHome to configure your firmware to change any default ports or intervals.
+
 ```
 substitutions:
   # Logger Level
