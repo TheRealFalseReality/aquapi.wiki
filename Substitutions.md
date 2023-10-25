@@ -9,10 +9,12 @@ substitutions:
 
   # pins
   dallasPin: "16"
-  opticalHighPin: "33"
-  opticalLowPin: "32"
-  sdaPin: "21"
-  sclPin: "22"
+  opticalHighPin: "33" # blue
+  opticalLowPin: "32" # yellow
+  auxPin1: "26"
+  auxPin2: "27"
+  sdaPin: "21" # blue
+  sclPin: "22" # yellow
   
   # EZO Circuit Addresses
   # pH circuit, who's address is 99
