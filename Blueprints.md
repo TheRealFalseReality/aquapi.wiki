@@ -23,3 +23,9 @@ This automation is intended to create an ATO (Automated-Top-Off) automation for 
 [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgist.github.com%2FTheRealFalseReality%2Feab1edda7c678b8763ecdcddb45f2f1a)
 
 [Raw Code](https://gist.github.com/TheRealFalseReality/eab1edda7c678b8763ecdcddb45f2f1a)
+
+## Lights
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgist.github.com%2FTheRealFalseReality%2F046bbbbef7cee12740190945d5ed22b9)
+
+[Raw Code](https://gist.github.com/TheRealFalseReality/046bbbbef7cee12740190945d5ed22b9)
