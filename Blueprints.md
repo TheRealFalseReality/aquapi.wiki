@@ -32,6 +32,7 @@ Create a script to toggle all your Aquarium Lights all at once.
 [Raw Code](https://gist.github.com/TheRealFalseReality/046bbbbef7cee12740190945d5ed22b9)
 
 ## Water Level Control
+Toggle multiple devices on/off based on water level.
 
 [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgist.github.com%2FTheRealFalseReality%2F6a764c0904067d44ca45e8e59a3d8747)
 
