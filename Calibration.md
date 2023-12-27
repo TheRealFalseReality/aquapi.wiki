@@ -1,5 +1,7 @@
 Calibration Instructions
 
+Add method to change to I2C mode 
+
 text:
   - platform: template
     name: pH - CUSTOM Command
