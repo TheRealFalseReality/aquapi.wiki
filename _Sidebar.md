@@ -1,7 +1,6 @@
 ![Screenshot 2024-02-22 000808](https://github.com/TheRealFalseReality/aquapi/assets/106857076/52a55ca2-e026-4139-b5fa-322de52fa59a)
-![PXL_20240224_0
-![PXL_20230529_200205979](https://github.com/TheRealFalseReality/aquapi/assets/106857076/7b89651d-e8c3-4459-840c-e7a0b6c4f476)
-22516268~2](https://github.com/TheRealFalseReality/aquapi/assets/106857076/e42ff665-a691-4b47-9b10-bae6f235042e)
+![PXL_20230529_200205979](https://github.com/TheRealFalseReality/aquapi/assets/106857076/cf230999-c968-46a0-88a5-210bd0570569)
+![PXL_20240224_022516268~2](https://github.com/TheRealFalseReality/aquapi/assets/106857076/80d41c10-2d22-40a2-ba8a-e2ec578954ff)
 
 AquaPi for ESPHome 
 
