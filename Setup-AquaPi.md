@@ -73,3 +73,10 @@ Alternatively, after connecting to Wifi, you can access the AquaPi web server wi
 ```
 This is the ESP32's web server.  
 *Hostname is the name of the device.* (In this example: `aquapi-6734b0.local/`)
+
+# Connect Sensors
+All sensors and their respective connectors are color-coded. 
+Green is for the Dallas Temperature Probe(s), up to 2 with an additional Y-cable
+Blue/Yellow is for the Optical Sensors, each connected to the supplied Y-cable
+Red is for all I2C sensors, all EZO sensors will connect to this, multiple via additional Y-cables.
+White is for optional sensors, such as additional optical sensors. Also connected to DAC Pins for other uses.
