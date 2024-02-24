@@ -1,11 +1,11 @@
 # Setup Instructions
 
 ## Connect Sensors
-All sensors and their respective connectors are color-coded. 
-Green is for the Dallas Temperature Probe(s), up to 2 with an additional Y-cable
-Blue/Yellow is for the Optical Sensors, each connected to the supplied Y-cable
-Red is for all I2C sensors, all EZO sensors will connect to this, multiple via additional Y-cables.
-White is for optional sensors, such as additional optical sensors. Also connected to DAC Pins for other uses.
+All sensors and their respective connectors are color-coded:  
+Green is for the Dallas Temperature Probe(s), up to 2 with an additional Y-cable.  
+Blue/Yellow is for the Optical Sensors, each connected to the supplied Y-cable.  
+Red is for all I2C sensors, all EZO sensors will connect to this, multiple via additional Y-cables.  
+White is for optional sensors, such as additional optical sensors. Also connected to DAC Pins for other uses.  
 
 ## Home Assistant
 1. Install and power on the Home Assistant device. Connect it via an ethernet cable.  
