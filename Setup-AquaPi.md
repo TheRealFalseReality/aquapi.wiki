@@ -14,8 +14,8 @@ homeassistant.local:8123
 | ------------- | ------------- |
 
 ### Connect AquaPi to Wifi
-***THIS CAN BE TRICKY, JUST KEEP TRYING TO CONNECT UNTIL IT LOADS THE LANDING PAGE***
 4. Power on the AquaPi and connect to Wifi:   
+***THIS CAN BE TRICKY, JUST KEEP TRYING TO CONNECT UNTIL IT LOADS THE LANDING PAGE***  
 On your Phone, connect to the Wifi Network `aquapi-xxxxxx`  
 *Note the name of the wifi, it macthes your devices name*  
 Select your Wifi ID, and enter your Wifi password  
