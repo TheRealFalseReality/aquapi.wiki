@@ -1,4 +1,13 @@
 # Setup Instructions
+
+## Connect Sensors
+All sensors and their respective connectors are color-coded. 
+Green is for the Dallas Temperature Probe(s), up to 2 with an additional Y-cable
+Blue/Yellow is for the Optical Sensors, each connected to the supplied Y-cable
+Red is for all I2C sensors, all EZO sensors will connect to this, multiple via additional Y-cables.
+White is for optional sensors, such as additional optical sensors. Also connected to DAC Pins for other uses.
+### Connect AquaPi to Wifi
+
 ## Home Assistant
 1. Install and power on the Home Assistant device. Connect it via an ethernet cable.  
 
@@ -12,14 +21,6 @@ homeassistant.local:8123
 
 | ![username](https://github.com/TheRealFalseReality/aquapi/assets/106857076/c42062c5-d0c5-4e4d-89ad-f71d497d9d68) | ![onboarding_devices](https://github.com/TheRealFalseReality/aquapi/assets/106857076/920ac524-c631-43a3-abe0-94bcece49be9) |
 | ------------- | ------------- |
-
-## Connect Sensors
-All sensors and their respective connectors are color-coded. 
-Green is for the Dallas Temperature Probe(s), up to 2 with an additional Y-cable
-Blue/Yellow is for the Optical Sensors, each connected to the supplied Y-cable
-Red is for all I2C sensors, all EZO sensors will connect to this, multiple via additional Y-cables.
-White is for optional sensors, such as additional optical sensors. Also connected to DAC Pins for other uses.
-### Connect AquaPi to Wifi
 
 4. Power on the AquaPi and connect to Wifi:   
 ***THIS CAN BE TRICKY, JUST KEEP TRYING TO CONNECT UNTIL IT LOADS THE LANDING PAGE***  
