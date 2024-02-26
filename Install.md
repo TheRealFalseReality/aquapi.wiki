@@ -11,11 +11,6 @@ If you do not want the last 5 digits of the MAC Address to be appended:
 ```
 name_add_mac_suffix: true
 ```
-To prevent it from importing the default config:
-```
-dashboard_import:
-  package_import_url: github://TheRealFalseReality/Aquaponics-Kit/aquaponics-kit.yaml@main
-```
 Using source code, you can also customize anything and add your own sensors! Make it your own!
 
 ## YAML Method
