@@ -5,6 +5,7 @@ You can alter these substitutions when using ESPHome to configure your firmware 
 substitutions:
   name: aquapi-486d9c
   friendly_name: AquaPi
+
   # Logger Level
   # Can use VERBOSE for more information
   logger: "DEBUG" 
