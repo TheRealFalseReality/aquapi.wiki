@@ -1,6 +1,6 @@
 # Blueprints for Automations & Scripts #TODO
 These are scripts and automations I created to control other devices within Home Assistant.  
-[Join the Community](https://community.home-assistant.io/u/therealfalsereality/activity/topics)
+### [Join the Community](https://community.home-assistant.io/u/therealfalsereality/activity/topics)
 
 ## [Feeding Script](https://community.home-assistant.io/t/turn-off-switches-to-feed-your-fish-for-a-certain-amount-of-time-then-turn-back-on-aquarium-script/600544)
 This script is intended to act as a feeding routine for your aquarium fish. You can choose multiple switches to turn off, such as return pumps, wave makers, skimmers, etc., and set the amount of time for feeding, typically 10 mins. The script will turn off the switch(es) for the set time, then turn the them back on automatically.
