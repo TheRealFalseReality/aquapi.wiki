@@ -3,7 +3,7 @@ You can alter these substitutions when using ESPHome to configure your firmware 
 
 ```
 substitutions:
-  name: aquapi-486d9c
+  name: aquapi
   friendly_name: AquaPi
 
   # Logger Level
