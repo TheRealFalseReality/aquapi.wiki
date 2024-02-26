@@ -1,6 +1,6 @@
 # Install Instructions
 ## From Install Page
-Use the [GitHub](https://therealfalsereality.github.io/aquapi/) pages to install software onto your AquaPi device via USB.  
+Use the [GitHub](https://therealfalsereality.github.io/aquapi/#installation) pages to install software onto your AquaPi device via USB.  
 ## From Releases
 Use [Releases](https://github.com/TheRealFalseReality/aquapi/releases) for a .bin and install via [ESPHome Web](https://web.esphome.io/).  
 ## From Source
