@@ -1,3 +1,3 @@
 # Circuit Diagram
 
-![circuit](https://github.com/TheRealFalseReality/aquapi/assets/106857076/30e3088b-8981-4425-bac6-95ef15b3472e)
+![Schmatic](https://github.com/TheRealFalseReality/aquapi/blob/3e92bbdffd78b12b43e8b0beea180099272db8ca/assests/image/Schematic.png)
