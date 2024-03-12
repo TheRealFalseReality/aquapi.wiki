@@ -78,5 +78,5 @@ Alternatively, after connecting to Wifi, you can access the AquaPi web server wi
 ```
 <hostname>.local/
 ```
-This is the ESP32's web server.  
+Replace `<hostname>` with the hostname of the AquaPi. This is the ESP32's web server.  
 *Hostname is the name of the device.* (In this example: `aquapi-6734b0.local/`)
