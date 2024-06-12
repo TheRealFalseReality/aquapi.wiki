@@ -1,4 +1,5 @@
-# AquaPi - SnapCam
+# [AquaPi - SnapCam](https://www.capitalcityaquatics.com/store/p/aquapi-snapcam)
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-snapcam)  
 [ESPHome Documentation](https://esphome.io/components/esp32_camera)
 
 ## Setup & Install
@@ -9,7 +10,7 @@
 [Default yaml](https://github.com/TheRealFalseReality/aquapi/blob/main/common/device_base_camera.yaml)
 
 ### Sample Config
-By default, the camera is in low resolution (640x480) which allows for a higher framerate, but you can raise the resolution at the cost of frames, essentially a snapshot camera.
+By default, the camera is in low resolution (640x480) which allows for a higher framerate, but you can raise the resolution at the cost of frames, essentially a snapshot camera.  
 Using the [ESPHome](https://www.home-assistant.io/integrations/esphome/) add-on, try this configuration:
 ```
 esp32_camera:
