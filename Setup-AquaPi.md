@@ -44,7 +44,7 @@ The Blue LED on the AquaPi should stop flashing when connected to Home Assistant
 | ![Screenshot_20230813-141640](https://github.com/TheRealFalseReality/aquapi/assets/106857076/338765f1-fed4-41fb-848b-873081df067d) | ![AScreenshot_20230813SD144346](https://github.com/TheRealFalseReality/aquapi/assets/106857076/46bb5ef7-a34f-4778-9715-efb512ed3b04)|
  | ------------- | ------------- |
 
-7. To get updates, install the Home Assistant Add-On named ESPHome. Once installed, launch the add-on and navigate to the User-Interface by using `OPEN WEB UI`.  
+7. To get updates, install the Home Assistant Add-On named [ESPHome](https://www.home-assistant.io/integrations/esphome/). Once installed, launch the add-on and navigate to the User-Interface by using `OPEN WEB UI`.  
 Add On Store:  
 
 [![Open your Home Assistant instance and show the Supervisor add-on store.](https://my.home-assistant.io/badges/supervisor_store.svg)](https://my.home-assistant.io/redirect/supervisor_store/)
