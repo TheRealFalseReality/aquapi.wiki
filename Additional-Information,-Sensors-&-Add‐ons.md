@@ -1,3 +1,26 @@
+# [EZO-PMP - Peristaltic Dosing Pump](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-pump-ezo)  
+[Documentation](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)
+
+## Setup & Install
+Plug into Red label cable of the AquaPi, this is the I2C connection for various EZO circuits.
+
+## Config
+### Default Address  
+The default address for the EZO-Pump is `103` but I wanted to support all 6 colors Atlas Scientific supplies so I changed the address based on specific colors.  
+
+**White** - 103  
+**Red** - 108  
+**Green** - 109  
+**Orange** - 110  
+**Yellow** - 104  
+**Blue** - 106  
+
+## Calibrate
+
+### Blueprints
+https://github.com/TheRealFalseReality/aquapi/wiki/Blueprints#ezo-pmp-dosing
+
 # [AquaPi - SnapCam](https://www.capitalcityaquatics.com/store/p/aquapi-snapcam)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-snapcam)  
 [ESPHome Documentation](https://esphome.io/components/esp32_camera)
