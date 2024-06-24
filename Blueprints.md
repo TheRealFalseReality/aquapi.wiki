@@ -9,6 +9,8 @@ This script is intended to act as a feeding routine for your aquarium fish. You 
 
 [Raw Code](https://gist.github.com/TheRealFalseReality/06d34488d84e81916768129b0398de25)
 
+## EZO-PMP Dosing
+
 ## [2 Part Doser Script](https://community.home-assistant.io/t/turn-on-a-switch-to-activate-doser-equipment-for-a-certain-amount-of-time-aquarium-script/600546)
 
 This script is intended to dose your aquarium for a certain amount of time. Choose an entity to turn on, typically a 2 part Doser @ 1.1 mL/min, then set the amount of time to dose for. The script will turn on the target switch for the set time, then the switch will turn off.
