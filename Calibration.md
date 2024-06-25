@@ -1,4 +1,4 @@
-# Calibration Instructions
+# AquaPi Calibration Instructions
 
 ## EZO-PMP - Peristaltic Pump
 A doser pump.
