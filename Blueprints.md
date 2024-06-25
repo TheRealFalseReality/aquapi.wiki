@@ -5,9 +5,9 @@ These are scripts and automations I created to control other devices within Home
 ## [Feeding Script](https://community.home-assistant.io/t/turn-off-switches-to-feed-your-fish-for-a-certain-amount-of-time-then-turn-back-on-aquarium-script/600544)
 This script is intended to act as a feeding routine for your aquarium fish. You can choose multiple switches to turn off, such as return pumps, wave makers, skimmers, etc., and set the amount of time for feeding, typically 10 mins. The script will turn off the switch(es) for the set time, then turn the them back on automatically.
 
-[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgist.github.com%2FTheRealFalseReality%2F06d34488d84e81916768129b0398de25)
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](upload://uJnkHdHBO1uq3MmSbHui1P7hhng.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FTheRealFalseReality%2Faquapi%2Fblob%2Fmain%2Fblueprints%2Fscript%2FTheRealFalseReality%2Faquarium_feeding.yaml)
 
-[Raw Code](https://gist.github.com/TheRealFalseReality/06d34488d84e81916768129b0398de25)
+[Raw Code](https://github.com/TheRealFalseReality/aquapi/blob/main/blueprints/script/TheRealFalseReality/aquarium_feeding.yaml)
 
 ## EZO-PMP Dosing
 
