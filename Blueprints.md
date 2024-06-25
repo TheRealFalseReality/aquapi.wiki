@@ -1,4 +1,4 @@
-# Automations & Scripts #TODO
+# Automations & Scripts
 These are scripts and automations (aka blueprints) I created to control other devices within Home Assistant.  
 ### [Join the Community](https://community.home-assistant.io/u/therealfalsereality/activity/topics)
 
