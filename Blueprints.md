@@ -22,7 +22,7 @@ This blueprint is intended to create an ATO (Automated-Top-Off) automation for y
 ### [Blueprint(s)](https://community.home-assistant.io/t/create-ato-automation-control-switches-based-off-binary-sensor-aquarium-automation/600941)
 
 ## [Lights](https://community.home-assistant.io/t/aquarium-toggle-lights-at-certain-times-of-day/684862)
-Create a script to toggle all your Aquarium Lights all at once.
+This blueprint can create a script to toggle all your Aquarium Lights all at once.
 
 ### [Blueprint(s)](https://community.home-assistant.io/t/aquarium-toggle-lights-at-certain-times-of-day/684862)
 
