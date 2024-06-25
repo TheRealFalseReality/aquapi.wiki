@@ -17,9 +17,10 @@ The default address for the EZO-Pump is `103` but I wanted to support all 6 colo
 **Blue** - 106  
 
 ## Calibrate
+[See Guide](https://github.com/TheRealFalseReality/aquapi/wiki/Calibration#ezo-pmp---peristaltic-pump)
 
 ### Blueprints
-https://github.com/TheRealFalseReality/aquapi/wiki/Blueprints#ezo-pmp-dosing
+[See Blueprints](https://github.com/TheRealFalseReality/aquapi/wiki/Blueprints#ezo-pmp-dosing)
 
 # [AquaPi - SnapCam](https://www.capitalcityaquatics.com/store/p/aquapi-snapcam)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-snapcam)  
