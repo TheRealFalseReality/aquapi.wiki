@@ -1,7 +1,7 @@
 # AquaPi Calibration Instructions  
 These instructions assume you are using the Home Assistant UI or ESPHome Web Server.
 
-## EZO-PMP - Peristaltic Pump
+## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 You will need a graduated cylinder and water. Assemble the Doser pump with tubes and connect to the AquaPi. You can prime the doser by using the `Dose Continuously` button. With graduated cylinder ready, dose a specific amount of volume into the cylinder and tell the EZO circuit what was actually dosed, then test by dosing a specific amount and see if it was expected.
 
 ### Calibration Guide
