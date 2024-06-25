@@ -7,7 +7,7 @@ This blueprint is intended to act as a feeding routine for your aquarium fish. Y
 
 ### [Blueprint(s)](https://community.home-assistant.io/t/aquarium-turn-off-switches-to-feed-your-fish-for-a-certain-amount-of-time-then-turn-back-on-script/600544)  
 
-## EZO-PMP Dosing #TODO
+## EZO-PMP - Peristaltic Dosing Pump
 
 ## [2 Part Doser](https://community.home-assistant.io/t/turn-on-a-switch-to-activate-doser-equipment-for-a-certain-amount-of-time-aquarium-script/600546)
 
