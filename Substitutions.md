@@ -29,9 +29,12 @@ substitutions:
   # RTD circuit, who's address is 102
   addRTD: "102"
   # PMP circuit, who's default address is 103
-  addPMP: "103"
-  addPMPWaste: "108" # Red - Waste Water
-  addPMPClean: "109" # Green - Clean Water
+  addPMP_1: "108" # Red
+  addPMP_2: "109" # Green
+  addPMP_3: "103" # White
+  addPMP_4: "103" # Orange
+  addPMP_5: "103" # Yellow
+  addPMP_6: "103" # Blue
   # HUM circuit, who's address is 111
   addHUM: "111"
   # CO2 circuit, who's address is 105
@@ -62,7 +65,12 @@ substitutions:
   # EZO RTD
   update_rtd: "60s"
   # EZO PMP
-  update_pmp: "60s"
+  update_pmp_1: "60s" # Red
+  update_pmp_2: "60s" # Green
+  update_pmp_3: "60s" # White
+  update_pmp_4: "60s" # Orange
+  update_pmp_5: "60s" # Yellow
+  update_pmp_6: "60s" # Blue
   # EZO HUM
   update_hum: "60s"
   # EZO CO2
@@ -80,12 +88,12 @@ substitutions:
   update_ec: "never"
   update_do: "never"
   update_rtd: "never"
-  update_pmp_1: "never"
-  update_pmp_2: "never"
-  update_pmp_3: "never"
-  update_pmp_4: "never"
-  update_pmp_5: "never"
-  update_pmp_6: "never"
+  update_pmp_1: "never" # Red
+  update_pmp_2: "never" # Green
+  update_pmp_3: "never" # White
+  update_pmp_4: "never" # Orange
+  update_pmp_5: "never" # Yellow
+  update_pmp_6: "never" # Blue
   update_hum: "never"
   update_co2: "never"
   update_orp: "never"
