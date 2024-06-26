@@ -28,12 +28,16 @@ substitutions:
   addDO: "97"
   # RTD circuit, who's address is 102
   addRTD: "102"
-  # PMP circuit, who's address is 103
+  # PMP circuit, who's default address is 103
   addPMP: "103"
+  addPMPWaste: "108" # Red - Waste Water
+  addPMPClean: "109" # Green - Clean Water
   # HUM circuit, who's address is 111
   addHUM: "111"
   # CO2 circuit, who's address is 105
   addCO2: "105"
+  # ORP circuit, who's address is 98
+  addORP: "98"
 
   # Calibration variables
   # 0C using Ice Water; 100C using Boiling Water  
@@ -63,4 +67,23 @@ substitutions:
   update_hum: "60s"
   # EZO CO2
   update_co2: "60s"
+  # EZO ORP
+  update_orp: "60s"
+
+```
+
+Just got the AquaPi without any add-ons and tired of seeing errors in the logs?
+```
+substitutions:
+  update_ph: "never"
+  update_ec: "never"
+  update_do: "never"
+  update_rtd: "never"
+  update_pmp: "never"
+  update_hum: "never"
+  update_co2: "never"
+  update_orp: "never"
+  update_button_co2: "365days"
+  update_button_ec: "365days"
+  update_button_hum: "365days"
 ```
