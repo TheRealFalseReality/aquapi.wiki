@@ -33,6 +33,8 @@ sensor:
       then:
         - component.update: temp_range_2
 
+# The Following is Optional
+
   # Convert to Fahrenheit - Temp. 2
   - platform: template
     state_class: "measurement"
