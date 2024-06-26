@@ -32,9 +32,9 @@ substitutions:
   addPMP_1: "108" # Red
   addPMP_2: "109" # Green
   addPMP_3: "103" # White
-  addPMP_4: "103" # Orange
-  addPMP_5: "103" # Yellow
-  addPMP_6: "103" # Blue
+  addPMP_4: "110" # Orange
+  addPMP_5: "104" # Yellow
+  addPMP_6: "106" # Blue
   # HUM circuit, who's address is 111
   addHUM: "111"
   # CO2 circuit, who's address is 105
