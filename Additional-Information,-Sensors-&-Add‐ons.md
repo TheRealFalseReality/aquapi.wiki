@@ -1,3 +1,147 @@
+# Temperature Sensor - Dallas
+The temperature probes are dallas one-wire probes, meaning they are little special. They each are assigned an address that you can only get by reading the device's logs once plugged in. Natively, the software only allows for 1 temperature probe so we don't need to get the specific address of a probe when we only have 1 attached, but in some cases, we want more than one.
+
+## Adding More
+You will need to go into AquaPi's logs to get the address of the probes, once obtained, we can edit the .yaml via ESPHome.
+
+### YAML
+```
+substitutions:
+  cal_0_2: "0.0"
+  cal_100_2: "100.0"
+
+sensor:
+  - id: !extend temp_1
+    address: <DALLAS_ADDRESS_1>
+
+  # Temperature Probe 2
+  - platform: dallas_temp
+    id: temp_2
+    icon: mdi:thermometer-lines
+    address: <DALLAS_ADDRESS_2>
+    name: "Temperature 2"
+    state_class: "measurement"
+    device_class: "temperature"
+    filters:
+      - calibrate_linear:
+          method: least_squares
+          datapoints:
+            - 0.0 -> ${cal_0_2}
+            - 100.0 -> ${cal_100_2}
+    disabled_by_default: true
+    on_value: 
+      then:
+        - component.update: temp_range_2
+
+  # Convert to Fahrenheit - Temp. 2
+  - platform: template
+    state_class: "measurement"
+    device_class: "temperature"
+    id: temp_f_2
+    lambda: |-
+      return id(temp_2).state * 9 / 5 + 32;
+
+  # Calibration Temp. 2 at 0C
+  - platform: template
+    name: Calibration at 0°C  - Temp. 2
+    id: cal_0_2_sen
+    icon: mdi:snowflake-alert
+    unit_of_measurement: "°C"
+    disabled_by_default: true
+    state_class: "measurement"
+    device_class: "temperature"
+    entity_category: "diagnostic"
+    lambda: |-
+      return {${cal_0_2}};
+
+  # Calibration Temp. 2 at 100C
+  - platform: template
+    name: Calibration at 100°C - Temp. 2
+    id: cal_100_2_sen
+    icon: mdi:water-thermometer
+    unit_of_measurement: "°C"
+    disabled_by_default: true
+    state_class: "measurement"
+    device_class: "temperature"
+    entity_category: "diagnostic"
+    lambda: |-
+      return {${cal_100_2}};
+
+binary_sensor:
+  - platform: template
+    name: Ideal Temperature 2
+    id: ideal_temp_2
+    icon: mdi:thermometer-check
+    disabled_by_default: true
+    lambda: |-
+      if (id(temp_range_2).state == "OK") {
+        return true;
+      } else {
+        return false;
+      }
+
+text_sensor:
+  # Temperature Range 2
+  - platform: template
+    name: Temperature 2 Range
+    id: temp_range_2
+    icon: mdi:thermometer-water
+    update_interval: "${update_temp}"
+    disabled_by_default: true
+    lambda: |-
+      if(id(temp_f_2).state <= id(range_cool_2).state) {
+        return {"Cool"};
+      }
+      if(id(temp_f_2).state < id(range_warm_2).state && id(temp_f_2).state > id(range_cool_2).state) {
+        return {"OK"};
+      }
+      if(id(temp_f_2).state >= id(range_warm_2).state) {
+        return {"Warm"};
+      }     
+      else {
+        return {"Unknown"};
+      }
+
+number:
+  # Temperature 2 when Cool
+  - platform: template
+    name: "Temp. 2 Cool"
+    id: range_cool_2
+    icon: mdi:snowflake-thermometer
+    optimistic: true
+    disabled_by_default: true
+    mode: box
+    min_value: 0.0
+    max_value: 100.0
+    step: 0.5
+    restore_value: True
+    initial_value: ${range_cool}
+    entity_category: "Config"
+    device_class: "temperature"
+    on_value: 
+      then:
+        - component.update: temp_range_2
+
+  # Temperature 2 when Warm
+  - platform: template
+    name: "Temp. 2 Warm"
+    icon: mdi:sun-thermometer
+    id: range_warm_2
+    optimistic: true
+    disabled_by_default: true
+    mode: box
+    min_value: 0.0
+    max_value: 100.0
+    step: 0.5
+    restore_value: True
+    initial_value: ${range_warm}
+    entity_category: "Config"
+    device_class: "temperature"
+    on_value: 
+      then:
+        - component.update: temp_range_2
+```
+
 # [EZO-PMP - Peristaltic Dosing Pump](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-pump-ezo)  
 [Documentation](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)
