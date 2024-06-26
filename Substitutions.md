@@ -72,6 +72,7 @@ substitutions:
 
 ```
 
+## Basic Mode
 Just got the AquaPi without any add-ons and tired of seeing errors in the logs?
 ```
 substitutions:
