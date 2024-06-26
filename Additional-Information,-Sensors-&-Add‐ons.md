@@ -28,7 +28,6 @@ sensor:
           datapoints:
             - 0.0 -> ${cal_0_2}
             - 100.0 -> ${cal_100_2}
-    disabled_by_default: true
     on_value: 
       then:
         - component.update: temp_range_2
@@ -49,7 +48,6 @@ sensor:
     id: cal_0_2_sen
     icon: mdi:snowflake-alert
     unit_of_measurement: "°C"
-    disabled_by_default: true
     state_class: "measurement"
     device_class: "temperature"
     entity_category: "diagnostic"
@@ -62,7 +60,6 @@ sensor:
     id: cal_100_2_sen
     icon: mdi:water-thermometer
     unit_of_measurement: "°C"
-    disabled_by_default: true
     state_class: "measurement"
     device_class: "temperature"
     entity_category: "diagnostic"
@@ -74,7 +71,6 @@ binary_sensor:
     name: Ideal Temperature 2
     id: ideal_temp_2
     icon: mdi:thermometer-check
-    disabled_by_default: true
     lambda: |-
       if (id(temp_range_2).state == "OK") {
         return true;
@@ -89,7 +85,6 @@ text_sensor:
     id: temp_range_2
     icon: mdi:thermometer-water
     update_interval: "${update_temp}"
-    disabled_by_default: true
     lambda: |-
       if(id(temp_f_2).state <= id(range_cool_2).state) {
         return {"Cool"};
@@ -111,7 +106,6 @@ number:
     id: range_cool_2
     icon: mdi:snowflake-thermometer
     optimistic: true
-    disabled_by_default: true
     mode: box
     min_value: 0.0
     max_value: 100.0
@@ -130,7 +124,6 @@ number:
     icon: mdi:sun-thermometer
     id: range_warm_2
     optimistic: true
-    disabled_by_default: true
     mode: box
     min_value: 0.0
     max_value: 100.0
