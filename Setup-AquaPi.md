@@ -59,8 +59,9 @@ Click on it, follow the promts and enter your Wifi credentials, and click `Insta
  | ------------- | ------------- |
  
 ## Update
-Update AquaPi Firmware by Using ESPHome, clicking on the 3-dots under your device, and choosing `Install`. It will pull the latest code from the GitHub repository. This method will preserve any custom changes you made to the yaml config.
-You can also update to the latest published release via Home Assistant frontend by using the `Update Firmware` button. With will install the latest published released firmware with the default configuration. Your custom yaml config code will be wiped, but if you use ESPHome, your custom .yaml file will be untouched.
+Update AquaPi Firmware by Using ESPHome, clicking on the 3-dots under your device, and choosing `Install`. It will pull the latest code from the GitHub repository. This method will preserve any custom changes you made to the yaml config.  
+
+You can also update to the latest published release via Home Assistant frontend by using the `Update Firmware` button. This will install the latest published released firmware, regardless of installed version, with the default configuration. Your custom yaml config code will be wiped, but if you use ESPHome, your custom .yaml file will be untouched.
 
 <details>
 <summary>See Screenshot</summary>
