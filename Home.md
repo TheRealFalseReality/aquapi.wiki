@@ -1,21 +1,32 @@
-# AquaPi for ESPHome
+# [AquaPi for ESPHome](https://therealfalsereality.github.io/aquapi/)
+<img ="left" src="https://github.com/TheRealFalseReality/aquapi/blob/5e4a82a5755e06d9029109c4bd55601596198b7c/assests/image/AquaPi%20Logo.png" alt="drawing" style="width:120px;"/>
 
 The Aquarium meets the Smart Home!  
 **[Setup Guide](https://github.com/TheRealFalseReality/aquapi/wiki/Setup-AquaPi)**
 
-Monitor your Aquarium's Temperature and Water Level. With EZO Circuit Boards and Probe upgrades, you can also monitor your pH, Salinity, Dissolved Oxygen and other EZO circuits and probes.  
-Powered by an [esp32](https://esphome.io/) and Controlled by [HomeAssistant](https://www.home-assistant.io/installation/). You can set alerts for anything, [make automations](https://github.com/TheRealFalseReality/aquapi/wiki/Blueprints) for auto-top-off, and make beautiful graphs of your aquarium's data.  
+AquaPi for ESPHome is a project that helps you build a powerful aquarium monitoring and automation system using affordable [ESPHome](https://esphome.io/) devices and [Home Assistant](https://www.home-assistant.io/installation/).
+Make endless automations and monitor temperature, water level, and upgrade for advanced aquarium monitoring: pH, salinity, dissolved oxygen, and more (using EZO circuits and probes).  
+
+Why use AquaPi?
+
+- **Open-source**: Freely available for anyone to access, modify, and contribute to.
+- **Modular**: Designed to be easily expanded and customized based on your specific needs.
+- **Modernized**: Utilizes the latest technologies and tools for a seamless user experience.
+- **Customizable**: Adapt the system to fit your unique aquarium setup and monitoring preferences.
+- **Versatile**: Expand the system's capabilities with your own compatible sensors and equipment.
+- **Affordable**: Offers a cost-effective alternative to many high-end monitoring solutions.
+- **Powerful**: Provides comprehensive monitoring capabilities for various water parameters.
 
 ### **[Buy Now!](https://www.capitalcityaquatics.com/store/p/aquapi)**
 | ![PXL_20230529_200205979](https://github.com/TheRealFalseReality/aquapi/assets/106857076/1ebcddb2-d481-48f0-9136-ca698cbe1889) | ![PXL_20240224_022516268~2](https://github.com/TheRealFalseReality/aquapi/assets/106857076/db50c972-2bbd-4c9f-9f62-fa6e62f41cf3) |
-| ------------- | ------------- |
+|--------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
 
 UI
 | ![Screenshot 2024-02-22 000808](https://github.com/TheRealFalseReality/aquapi/assets/106857076/e985df09-6e08-474d-aa9c-b4e803a5c20c) | ![Screenshot 2024-02-22 001408](https://github.com/TheRealFalseReality/aquapi/assets/106857076/a430aabc-2c28-43e7-9779-3c5c04c4b7db)  |
 | ------------- | ------------- |
 
-### Home Assistand Dashboard & Card Examples
-If you want to try some of the Dashboard or Cards I use, follow the link below. You may need addtional integrations or custom cards for some of them!  
+### Home Assistant Dashboard & Card Examples
+If you want to try some of the Dashboard or Cards I use, follow the link below. You may need additional integrations or custom cards for some of them!  
 **[Example HomeAssistant Cards & Templates](https://github.com/TheRealFalseReality/aquapi/tree/main/Example%20HomeAssistant%20Cards%20%26%20Templates)**  
 
 ## Hardware Used
@@ -46,10 +57,20 @@ Get [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
   - Range: 0.07 − 500,000+ μS/cm
   - Time Before Recalibration: ~10 Years
   - Life Expectancy: ~10 Years
+    
+**Dissolved Oxygen:** *Atlas Scientific DO: [EZO-DO](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf) & [Dissolved Oxygen Probe](https://files.atlas-scientific.com/LG_DO_probe.pdf)*  
+  - EZO™ DO Embedded Circuit  
+  - Range: 0.00 - 100 mg/L (0 - 350% saturation)
+  - Life Expectancy: ~4 Years
+    
+**ORP:** *Atlas Scientific ORP: [EZO-ORP](https://files.atlas-scientific.com/ORP_EZO_Datasheet.pdf) & [ORP Probe](https://files.atlas-scientific.com/orp_probe.pdf)*  
+  - EZO™ ORP Embedded Circuit  
+  - Range: -2000mV - 2000 mV
+  - Life Expectancy: ~2 Years
 
-**Pump:** *Atlas Scientific Pump: [EZO-PMP](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)*  
+**Peristaltic Dosing Pump:** *Atlas Scientific Pump: [EZO-PMP](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)*  
   - EZO™ Pump Embedded Circuit  
-  - Flow Rate: 0.5ml to 105ml/mins
+  - Flow Rate: 0.5ml to 105ml/min
   - Tube Size: 5mm
   - Head Height: 8.1m(26.5')
 
@@ -59,19 +80,11 @@ Get [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
   - Life Expectancy: ~5.5 Years
 
 **Other EZO probes that should work but not yet tested:**  
-[Dissolved Oxygen](https://files.atlas-scientific.com/LG_DO_probe.pdf), 
 [Humidity](https://files.atlas-scientific.com/EZO-HUM-Datasheet.pdf), 
-[ORP](https://files.atlas-scientific.com/orp_probe.pdf),
-[Temperture](https://files.atlas-scientific.com/EZO_RTD_Datasheet.pdf)
+[Temperature](https://files.atlas-scientific.com/EZO_RTD_Datasheet.pdf)
 
 ### Circuit Diagram
 [See Wiki](https://github.com/TheRealFalseReality/aquapi/wiki/Circuit) for more details on the circuit.  
-<details>
-<summary>See Diagram</summary>
-
-![circuit](https://github.com/TheRealFalseReality/aquapi/assets/106857076/65fef85b-ccf2-437b-ac94-f7e87cd957a0)
-
-</details>  
 
 ## Software Used  
 [**Home Assistant**](https://www.home-assistant.io/): Open source home automation that puts local control and privacy first.   
@@ -89,7 +102,7 @@ Setting up Home Assistant and Connecting AquaPi to your Wifi.
 Updating the AquaPi.
 
 ### [Web Server](https://github.com/TheRealFalseReality/aquapi/wiki/Setup-AquaPi#update)
-Connecting to the AquaPi without Home Assisstant.
+Connecting to the AquaPi without Home Assistant.
 
 ## Blueprints
 **[See Wiki](https://github.com/TheRealFalseReality/aquapi/wiki/Blueprints)**  
