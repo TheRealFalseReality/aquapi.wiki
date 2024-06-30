@@ -1,5 +1,6 @@
 # [Aquarium Bluepints](https://www.home-assistant.io/docs/automation/using_blueprints/)
 These are scripts and automations (aka blueprints) I created to control other devices within Home Assistant.  
+Click the links to go to the community pages and add the blueprint.
 ### [Join the Community](https://community.home-assistant.io/u/therealfalsereality/activity/topics)
 
 ## [Feeding](https://community.home-assistant.io/t/aquarium-turn-off-switches-to-feed-your-fish-for-a-certain-amount-of-time-then-turn-back-on-script/600544)
