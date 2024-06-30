@@ -155,6 +155,14 @@ The default address for the EZO-Pump is `103` but I wanted to support all 6 colo
 **Yellow** - 104  
 **Blue** - 106  
 
+### Home Assistant Aliases
+**White** - *Pump*  
+**Red** - *Pump Waste*  
+**Green** - *Pump Clean*  
+**Orange** - *Pump Orange*  
+**Yellow** - *Pump Yellow*  
+**Blue** - *Pump Blue*  
+
 ## Calibrate
 [See Guide](https://github.com/TheRealFalseReality/aquapi/wiki/Calibration#ezo-pmp---peristaltic-dosing-pump)
 
