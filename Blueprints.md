@@ -1,4 +1,4 @@
-# Automations & Scripts
+# [Automations & Scripts](https://www.home-assistant.io/docs/automation/using_blueprints/)
 These are scripts and automations (aka blueprints) I created to control other devices within Home Assistant.  
 ### [Join the Community](https://community.home-assistant.io/u/therealfalsereality/activity/topics)
 
