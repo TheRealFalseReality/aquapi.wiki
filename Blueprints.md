@@ -14,7 +14,7 @@ These blueprints are intended to control Atlas Scientific (EZO-PMP) peristaltic 
 [Water Change](https://community.home-assistant.io/t/atlas-scientific-ezo-pmp-peristaltic-pumps/744639#water-change-2)  
 Control 2 EZO pumps simultaneously  to remove waste water while adding clean water.
 
-[Dosing](https://community.home-assistant.io/t/atlas-scientific-ezo-pmp-peristaltic-pumps/744639#dosing-9)
+[Dosing](https://community.home-assistant.io/t/atlas-scientific-ezo-pmp-peristaltic-pumps/744639#dosing-9)  
 Control an EZO pump to dose a specific amount of liquid.
 
 ### [Blueprint(s)](https://community.home-assistant.io/t/atlas-scientific-ezo-pmp-peristaltic-pumps/744639/1)
