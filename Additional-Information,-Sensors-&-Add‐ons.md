@@ -145,7 +145,7 @@ number:
 Try only using the `Dose Volume` methods or *Quick Water Change* blueprints.**
 
 ## Setup & Install
-Plug into Red label cable of the AquaPi, this is the I2C connection for various EZO circuits.
+The Pump cases are designed to attach directly onto the AquaPi base product. There are up to 8 removable plugs on the AquaPi, you can remove 2 adjacent ones and insert the pump case into the empty plug holes. Plug into Red label cable of the AquaPi, this is the I2C connection for various EZO circuits.
 
 ## Config
 ### Default Address  
