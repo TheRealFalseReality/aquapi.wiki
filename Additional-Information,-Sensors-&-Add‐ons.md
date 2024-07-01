@@ -141,8 +141,8 @@ number:
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-pump-ezo)  
 [Documentation](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf) 
 
-***NOTE***: **Using `Dose Volume for Time` can fail sometimes. In using the pump to dose 5 gallons over 8 hours, sometimes the pump would stop working and it would needed to be tapped or jostled to get it started again.  
-Try only using the `Dose Volume` methods or *Quick Water Change* blueprints.**
+***NOTE***: **Using `Dose Volume for Time` can fail sometimes. In using the pump to dose 5 gallons over 8 hours, sometimes the pump would stop working and it would needed to be tapped or jostled to get it started again.**  
+***Try only using the `Dose Volume` methods or Quick Water Change blueprints.***
 
 ## Setup & Install
 The Pump cases are designed to attach directly onto the AquaPi base product. There are up to 8 removable plugs on the AquaPi, you can remove 2 adjacent ones and insert the pump case into the empty plug holes.  
