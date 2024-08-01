@@ -24,7 +24,9 @@ Save some money and buy the parts yourself and assemble it yourself! The best DI
 [**4-Pin Cable**](https://amzn.to/3YnmUGu) For EZO circuits, I2C or 4 pin sensors.  
 
 ### Microcontroller and Circuit Board
-You can use any ESP32 board and any method to connect your sensors to your pins, but the following is what I use for the AquaPi I sell.
+[**ESP32 DevKit Board**](https://amzn.to/4chJzra) Connects to AquaPi circuit board, but can be used with any custom HAT boards or connecors. This is what controls everything and where the AquaPi software is installed on. (but I'm sure you already knew that!)  
+*You can use any ESP32 board and any method to connect your sensors to your pins, but the following is what I use for the AquaPi I sell.*  
+[**AquaPi Circuit Board**](https://www.capitalcityaquatics.com/store/p/aquapi-circuit-board) My custom circuit board with Power and Indicator LEDs, a resistor for Dallas Probes, and terminal blocks for I2C and many GPIO pins.  
 
 ### Sensors
 
@@ -33,5 +35,9 @@ You can use any ESP32 board and any method to connect your sensors to your pins,
 [**2-Pin Cable**](https://amzn.to/3WxaSrD) For any 2 pin (binary) sensors.  
 
 ## More Information
+
+### [Install AquaPi](https://github.com/TheRealFalseReality/aquapi/wiki/Install)  
+### [Setup AquaPi](https://github.com/TheRealFalseReality/aquapi/wiki/Setup-AquaPi)
+
 ### [Amazon List](https://a.co/j2iSG09)
 This is my personal [**Amazon List**](https://a.co/j2iSG09) of AquaPi parts I use or parts I plan to use. It changes at lot and may not be fully complete. Use as a reference.
