@@ -25,6 +25,7 @@ To seal and waterproof sensor cables when connected.
 [**USB Power Cable**](https://amzn.to/4frXrBO)  
 
 [**Micro USB Panel Mount**](https://amzn.to/3WxF5GO)  
+To connect to the ESP32 DevKit and printed case.  
 [**3-Pin Cable**](https://amzn.to/4d3WBK0)  
 For Dallas temperature sensor or any 3 pin sensors.  
 [**4-Pin Cable**](https://amzn.to/3YnmUGu)  
