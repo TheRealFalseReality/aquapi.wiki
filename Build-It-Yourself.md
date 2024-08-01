@@ -49,7 +49,7 @@ LOW is pin: 33, HIGH is pin: 32
 [**4-Pin Cable Splitter**](https://amzn.to/3ylnZnE)  
 To connect 2 IR sensors to a single cable. Connect power(red -> red) and gnd(green -> black) for both sensors. Then, connect the cable signal wire (yellow, pin: 33) to the signal wire of one of the IR sensor's signal wire (yellow -> yellow), you will not use the remaining wire on the the cable (blue) for this sensor. Now, do the same for the other IR sensor, but connect cable signal wire (blue, pin: 32) to the signal wire of one of the IR sensor's signal wire (blue -> yellow), you will not use the remaining wire on the the cable (yellow) for this sensor.   
 
-**Water Leak**
+**Water Leak**  
 Currently in-progress
 
 [**Atlas-Scientific EZO Circuits**](https://atlas-scientific.com/)  
@@ -61,7 +61,7 @@ To color code sensors for easy identification.
 [**2-Pin Cable**](https://amzn.to/3WxaSrD)  
 For any 2 pin (binary) sensors.  
 [**3-Pin Cable Splitter**](https://amzn.to/3LVi0c5)  
-To daisy chain Dallas sensors. 
+To daisy chain Dallas sensors.  
 [**4-Pin Cable Splitter**](https://amzn.to/3ylnZnE)  
 To daisy chain EZO sensors.  
 
