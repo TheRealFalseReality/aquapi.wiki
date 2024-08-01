@@ -40,7 +40,8 @@ My custom circuit board with Power and Indicator LEDs, a resistor for Dallas Pro
 A Raspberry Pi to run [Home Assistant](https://www.home-assistant.io/blog/2017/07/25/introducing-hassio/) on. This is the brains of the Home Automation. Learn how to use this to maximize your aquarium automation experience. (If you're here, you may already know this as well and already have a Home Assitanct instance!) (A RPi 4 will work as well)   
 
 ### Sensors
-[**Dallas (DS18B20) Temperature Sensor**](https://amzn.to/4d7BK8t) To connect to one of the 3-Pin Cables, can be daisy chained.  
+[**Dallas (DS18B20) Temperature Sensor**](https://amzn.to/4d7BK8t)  
+To connect to one of the 3-Pin Cables, can be daisy chained.  
 
 **Water Level**  
 [**Optical Infrared Sensor**](https://amzn.to/46tp89i)x2  
@@ -51,7 +52,8 @@ To connect 2 IR sensors to a single cable. Connect power(red -> red) and gnd(gre
 **Water Leak**
 Currently in-progress
 
-
+[**Atlas-Scientific EZO Circuits**](https://atlas-scientific.com/)  
+I provide support for most (hopefully all) EZO circuits. These are connected to the 4-Pin cables, via I2C protocol. Connect yellow cable wire to the corresponding TX/sda pin on the EZO board. Connect blue cable wire to the corresponding RX/scl pin on the EZO board. You can use whatever is easiest for you to do this, but for my custom EZO cases, I use JST connectors to connect the cables to the isolator boards.      
 
 ### Optional
 [**Heat Shrink Tubing, Color**](https://amzn.to/4doL9Ip)  
@@ -59,7 +61,7 @@ To color code sensors for easy identification.
 [**2-Pin Cable**](https://amzn.to/3WxaSrD)  
 For any 2 pin (binary) sensors.  
 [**3-Pin Cable Splitter**](https://amzn.to/3LVi0c5)  
-To daisy chain Dallas sensors.  
+To daisy chain Dallas sensors. 
 [**4-Pin Cable Splitter**](https://amzn.to/3ylnZnE)  
 To daisy chain EZO sensors.  
 
