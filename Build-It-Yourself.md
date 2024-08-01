@@ -49,7 +49,7 @@ To connect to one of the 3-Pin Cables, can be daisy chained.
 LOW is pin: 33, HIGH is pin: 32  
 [**4-Pin Cable Splitter**](https://amzn.to/3ylnZnE)  
 To connect 2 IR sensors to a single cable. Connect power(red -> red) and gnd(green -> black) for both sensors. Then, connect the cable signal wire (yellow, pin: 33) to the signal wire of one of the IR sensor's signal wire (yellow -> yellow), you will not use the remaining wire on the the cable (blue) for this sensor. Now, do the same for the other IR sensor, but connect cable signal wire (blue, pin: 32) to the signal wire of one of the IR sensor's signal wire (blue -> yellow), you will not use the remaining wire on the the cable (yellow) for this sensor.   
-[WaterLevelBracket](https://github.com/TheRealFalseReality/aquapi/tree/main/assests/STLModels/WaterLevelBracket):  
+[WaterLevelBracket](https://github.com/TheRealFalseReality/aquapi/tree/main/assests/STLModels/WaterLevelBracket)  
 My custom mount for these sensors. Note that this is a magnetic mount and has a void in the middle for the magnet to be inserted during the print.  
 
 **Water Leak**  
