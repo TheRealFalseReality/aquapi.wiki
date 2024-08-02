@@ -16,6 +16,8 @@ Screws to attach custom circuit board(s) to case.
 To connect to printed case and seal assembled sensor cables to case.  
 [**Solder Seal Wire Connectors**](https://amzn.to/3Ab1iD9)  
 To connect cables to sensors.  
+[**JST Wire Connectors**](https://amzn.to/3WyCdcK)  
+Connects 4-pin cables to EZO circuits    
 [**Heat Shrink Tubing w/Adhesive**](https://amzn.to/3A5pzur)  
 To seal and waterproof sensor cables when connected.  
 
