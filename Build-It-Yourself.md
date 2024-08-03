@@ -72,7 +72,7 @@ To daisy chain EZO sensors.
 [**Calibration Solutions, pH & ORP**](https://amzn.to/3WuVaxa)  
 To calibrate pH and ORP.  
 [**Calibration Solutions, pH, ORP and Conductivity**](https://amzn.to/3LVTR5a)  
-To calibrate pH, ORP and conductivity.  
+To calibrate pH, ORP and Conductivity.  
 [**Kasa Power Strip**](https://amzn.to/4fseF1V)  
 To control various pumps or equipment with Home Assistant.  
 
