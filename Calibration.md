@@ -1,4 +1,4 @@
-# AquaPi Calibration Instructions  
+# AquaPi EZO Circuits Calibration Instructions  
 These instructions assume you are using the Home Assistant UI or ESPHome Web Server.
 
 ## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
