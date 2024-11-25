@@ -3,7 +3,7 @@ These instructions assume you are using the Home Assistant UI or ESPHome Web Ser
 For everything mentioned below, you can use the entities in the AquaPi Device under Integrations in Home Assistant. There is a selector entity you use to select the command, and also a button to send that command. There is an entity that reads the output of that command.  
 You can also use actions under Developer Tools in Home Assistant to send specific calibration commands.
 
-## [EZO-pH]
+## [EZO-pH]() - pH
 [Datasheet](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf) 
 
 **Example cards:** 
