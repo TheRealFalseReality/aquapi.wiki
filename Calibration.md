@@ -7,7 +7,7 @@ You can also use actions under Developer Tools in Home Assistant to send specifi
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 [Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
 
-## [EZO-pH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
+## [EZO-PH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
 [Documentation](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf)
 
