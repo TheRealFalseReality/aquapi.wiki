@@ -10,22 +10,26 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 [Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
 
-**Send Commands using the corresponding actions or button entity: `button.aquapi_XXXXXX_do_command_send_selected`**
+**Send Commands using the button entity: `button.aquapi_XXXXXX_do_command_send_selected` or by using actions**
 
 ### Calibration Guide
 1. Using Entity: `DO - Command Select`, select `Output Units - All (Default)` and send the command.
 2. Calibrate in Air, aka dry or High. ~9.09 mg/L
 3. Calibrate at 0 mg/L, aka Low.
-4. For Saltwater tanks, run the Salinity compensation action. `ESPHome: aquapi_XXXXXX_do_salinity_compensation_35ppt` See [example card](https://github.com/TheRealFalseReality/aquapi/wiki/Calibration#example-cards-for-calibration).
+4. For Saltwater tanks, run the Salinity compensation Command. `Salinity Compensation @ 35ppt`
+5. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_do_command_result` will output 2 if followed above steps.
 
 ## [EZO-PH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
 [Documentation](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf)
 
-**Send Commands using actions or button entity: `button.aquapi_XXXXXX_ph_command_send_selected`**
+**Send Commands using the button entity: `button.aquapi_XXXXXX_ph_command_send_selected` or by using actions**
 
 ### Calibration Guide
-1. 
+1. Calibrate using Mid(7.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ MID = 7 (WILL RESET CALIBRATION)` and send the command.
+2. Calibrate using Low(4.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ LOW = 4 (WILL RESET CALIBRATION)` and send the command.
+3. Calibrate using High(10.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ HIGH = 10 (WILL RESET CALIBRATION)` and send the command. (Can also use 10.01 solution and corresponding command)
+4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ph_command_result` will output 3 if followed above steps. (Can also calibrate using 2 points)
 
 ## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Datasheet](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)  
