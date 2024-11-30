@@ -40,6 +40,8 @@ You will need a graduated cylinder and water. Assemble the Doser pump with tubes
 
 # Example Cards for Calibration
 Replace with your specific AquaPi device and sensor type (default below is for Salinity)
+
+Generic Sensor Calibration Card:
 ```
 type: entities
 entities:
@@ -60,7 +62,7 @@ header:
   entity: sensor.aquapi_f2c1e4_salinity
 title: AquaPi Calibration for Conductivity
 ```
-Read probe for about 60 seconds
+Read probe for about 60 seconds:
 ```
 show_name: true
 show_icon: true
@@ -72,7 +74,7 @@ tap_action:
 icon: mdi:infinity
 name: Read for 60s
 ```
-Dissolved Oxygen Salinity Compensation
+Dissolved Oxygen Salinity Compensation:
 ```
 show_name: true
 show_icon: true
