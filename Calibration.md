@@ -81,6 +81,8 @@ tap_action:
   action: perform-action
   perform_action: esphome.aquapi_f2c1e4_do_salinity_compensation_35ppt
   target: {}
+  confirmation:
+    text: Are you sure?
 icon: mdi:shaker
 name: Salinity Compensation
 ```
