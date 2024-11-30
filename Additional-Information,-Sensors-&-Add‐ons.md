@@ -137,6 +137,14 @@ number:
         - component.update: temp_range_2
 ```
 
+# EZO-DO - Dissolved Oxygen
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
+[Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
+
+# EZO-pH - pH
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
+[Documentation](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf)
+
 # EZO-PMP - Peristaltic Dosing Pump
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-pump-ezo)  
 [Documentation](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf) 
@@ -172,10 +180,6 @@ The default address for the EZO-Pump is `103` but I wanted to support all 6 colo
 
 ### Blueprints
 [See Blueprints](https://github.com/TheRealFalseReality/aquapi/wiki/Blueprints#ezo-pmp---peristaltic-dosing-pump)
-
-# EZO-DO - Dissolved Oxygen
-[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
-[Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
 
 # AquaPi - SnapCam
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-snapcam)  
