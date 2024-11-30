@@ -16,16 +16,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 1. Using Entity: `DO - Command Select`, select `Output Units - All (Default)` and send the command.
 2. Calibrate in Air, aka dry or High. ~9.09 mg/L
 3. Calibrate at 0 mg/L, aka Low.
-4. For Saltwater tanks, run the Salinity compensation action. `ESPHome: aquapi_XXXXXX_do_salinity_compensation_35ppt` See [example card](show_name: true
-show_icon: true
-type: button
-tap_action:
-  action: perform-action
-  perform_action: esphome.aquapi_f2c1e4_do_salinity_compensation_35ppt
-  target: {}
-icon: mdi:shaker
-name: Salinity Compensation
-).
+4. For Saltwater tanks, run the Salinity compensation action. `ESPHome: aquapi_XXXXXX_do_salinity_compensation_35ppt` See [example card](https://github.com/TheRealFalseReality/aquapi/wiki/Calibration#example-cards-for-calibration).
 
 ## [EZO-PH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
