@@ -18,7 +18,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 3. Calibrate at 0 mg/L, aka Low.
 4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_do_command_result` will output 2 if followed above steps.
 5. For Saltwater tanks, run the Salinity Compensation Command. `Salinity Compensation @ 35ppt`
-6. Check salinity compensation with command `Salinity Compensation Value`. The entity `sensor.aquapi_XXXXXX_do_command_result` will output ?S,35.0,ppt if followed step 5 (saltwater tanks).
+6. Check salinity compensation with command `Salinity Compensation Value`. The entity `sensor.aquapi_XXXXXX_do_command_result` will output `?S,35.0,ppt` if followed step 5 (saltwater tanks).
 
 ## [EZO-PH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
@@ -30,7 +30,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 1. Calibrate using Mid(7.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ MID = 7 (WILL RESET CALIBRATION)` and send the command.
 2. Calibrate using Low(4.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ LOW = 4 (WILL RESET CALIBRATION)` and send the command.
 3. Calibrate using High(10.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ HIGH = 10 (WILL RESET CALIBRATION)` and send the command. (Can also use 10.01 solution and corresponding command)
-4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ph_command_result` will output 3 if followed above steps. (Can also calibrate using 2 points)
+4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ph_command_result` will output `3` if followed above steps. (Can also calibrate using 2 points, and will output `2`)
 
 ## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Datasheet](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)  
