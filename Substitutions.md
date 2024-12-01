@@ -60,8 +60,10 @@ substitutions:
   update_ph: "60s"
   # EZO EC
   update_ec: "60s"
+  update_button_ec: "60s"
   # EZO DO
   update_do: "60s"
+  update_button_do: "60s"
   # EZO RTD
   update_rtd: "60s"
   # EZO PMP
@@ -73,8 +75,10 @@ substitutions:
   update_pmp_blue: "never"
   # EZO HUM
   update_hum: "60s"
+  update_button_co2: "60s"
   # EZO CO2
   update_co2: "60s"
+  update_button_hum: "60s"
   # EZO ORP
   update_orp: "60s"
 
