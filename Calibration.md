@@ -5,6 +5,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 - You can also use actions under Developer Tools in Home Assistant to send specific calibration commands.
 - For probe calibration, always wait for reading to stabilize for at least 30 seconds before calibrating each step.
 - Add the cards at the end of this page for easier access to specific entities for calibration.
+- If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
 
 ## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
