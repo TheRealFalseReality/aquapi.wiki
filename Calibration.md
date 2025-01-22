@@ -45,9 +45,9 @@ You will need a graduated cylinder and water. Assemble the Doser pump with tubes
 5. Test by inputting a specific amount into the `Volume to Dose` input number field and `Dose Volume` into the cylinder. Repeat steps above if inaccurate.
 
 # Example Cards for Calibration
-Replace with your specific AquaPi device and sensor type (default below is for Salinity)
 
-Generic Sensor Calibration Card:
+Generic Sensor Calibration Card:  
+Replace with your specific AquaPi device and sensor type (default below is for Salinity)
 ```
 type: entities
 entities:
