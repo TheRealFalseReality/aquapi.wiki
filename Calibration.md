@@ -3,7 +3,7 @@ Tips:
 - These instructions assume you are using the Home Assistant UI or ESPHome Web Server.
 For everything mentioned below, you can use the entities in the AquaPi Device under Integrations in Home Assistant. There is a selector entity you use to select the command, and also a button to send that command. There is an entity that reads the output of that command.  
 - You can also use actions under Developer Tools in Home Assistant to send specific calibration commands.
-- For probe calibration, always wait for reading to stabilize for at least 30 seconds before calibrating each step.
+- For probe calibration, always rinse off probe with RO or distilled water after using each calibration solution, shake well to release any air bubbles, and wait for reading to stabilize for at least 30 seconds before calibrating each step.
 - Add the cards at the end of this page for easier access to specific entities for calibration.
 - If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
 
