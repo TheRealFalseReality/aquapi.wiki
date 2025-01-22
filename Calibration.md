@@ -7,6 +7,12 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 - Add the cards at the end of this page for easier access to specific entities for calibration.
 - If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
 
+## [EZO-EC - Conductivity](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
+[Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
+
+**Send Commands using the button entity: `button.aquapi_XXXXXX_do_command_send_selected` or by using actions**
+
 ## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 [Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
