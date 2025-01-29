@@ -1,10 +1,10 @@
 # Circuit Diagram
 [Full Pinout Reference](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)
 
-## rev3 - Current
+## rev3
 TODO - Label DAC, PWM, ADC Pins on board
 
-## rev2
+## rev2 - Current
 ![rev2Schematic](https://github.com/user-attachments/assets/1e9388e7-9cd9-4819-a3c7-f12610a2c899)
 
 
