@@ -5,7 +5,7 @@
 TODO - Label DAC, PWM, ADC Pins on board
 
 ## rev2 - Current
-![rev2Schematic](https://github.com/TheRealFalseReality/aquapi/blob/4ae31deea09f64729c564ad1b9adb91f771d680a/assests/image/Schematicv2.png)
+![rev2Schematic](https://github.com/TheRealFalseReality/aquapi/blob/main/assests/image/Schematicv2.png)
 
 
 ## rev1
