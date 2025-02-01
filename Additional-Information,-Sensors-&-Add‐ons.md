@@ -141,6 +141,10 @@ number:
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 [Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
 
+# EZO-EC - Conductivity
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ec-ezo)  
+[Documentation](https://files.atlas-scientific.com/EC_EZO_Datasheet.pdf)
+
 # EZO-pH - pH
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
 [Documentation](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf)
