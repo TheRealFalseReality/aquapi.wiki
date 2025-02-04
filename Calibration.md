@@ -13,6 +13,13 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 
 **Send Commands using the button entity: `button.aquapi_XXXXXX_ec_command_send_selected` or by using actions**
 
+### Calibration Guide
+1. Using Entity: `EC - Command Select`, select `Output Units - All (Default)` and send the command.
+2. Calibrate  0 µS/cm, aka dry. Select `Calibrate @ DRY (WILL RESET CALIBRATION)`.
+3. Calibrate at 12,880 µS/cm, aka Low. Select `Calibrate @ LOW = 12880 (WILL RESET CALIBRATION)`.
+3. Calibrate at 80,000 µS/cm, aka High. Select `Calibrate @ HIGH = 80000 (WILL RESET CALIBRATION)`.
+4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ec_command_result` will output `2` if followed above steps.
+
 ## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 [Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
@@ -21,8 +28,8 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 
 ### Calibration Guide
 1. Using Entity: `DO - Command Select`, select `Output Units - All (Default)` and send the command.
-2. Calibrate in Air, aka dry or High. ~9.09 mg/L
-3. Calibrate at 0 mg/L, aka Low.
+2. Calibrate in Air, aka dry. ~9.09 mg/L  Select `Calibrate @ DRY (WILL RESET CALIBRATION)`.
+3. Calibrate at 0 mg/L, aka Low or 0%. Select `Calibrate @ 0% (WILL RESET CALIBRATION)`.
 4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_do_command_result` will output `2` if followed above steps.
 5. For Saltwater tanks, run the Salinity Compensation Command. `Salinity Compensation @ 35ppt`
 6. Check salinity compensation with command `Salinity Compensation Value`. The entity `sensor.aquapi_XXXXXX_do_command_result` will output `?S,35.0,ppt` if followed step 5 (saltwater tanks).
