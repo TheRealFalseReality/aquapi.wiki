@@ -19,6 +19,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 3. Calibrate at 12,880 µS/cm, aka Low. Select `Calibrate @ LOW = 12880 (WILL RESET CALIBRATION)`.
 3. Calibrate at 80,000 µS/cm, aka High. Select `Calibrate @ HIGH = 80000 (WILL RESET CALIBRATION)`.
 4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ec_command_result` will output `2` if followed above steps.
+5. RECOMMENDED: For more accurate TDS value select `Set TDS Value to NaCl - 0.48`. Default is 0.54.
 
 ## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
