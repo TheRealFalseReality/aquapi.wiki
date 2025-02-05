@@ -6,6 +6,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 - For probe calibration, always rinse off probe with RO or distilled water after using each calibration solution, shake well to release any air bubbles, and wait for reading to stabilize for at least 30 seconds before calibrating each step.
 - Add the cards at the end of this page for easier access to specific entities for calibration.
 - If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
+- You can now send custom commands to the EZO circuit via actions (Developer Tools -> Actions). See the Atlas Scientific Documentation for each respective probe. For example, `ESPHome: aquapi_XXXXXX_ec_custom_command`, set command to `R` to read the probe, or `Status` to get general status of the circuit. Results will be updated via the entity `sensor.aquapi_XXXXXX_ec_command_result`. I may create a page with all the commands, but for now, use the documentation.
 
 ## [EZO-EC - Conductivity](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-ec---conductivity)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ec-ezo)  
