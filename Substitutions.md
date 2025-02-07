@@ -29,12 +29,7 @@ substitutions:
   # RTD circuit, who's address is 102
   addRTD: "102"
   # PMP circuit, who's default address is 103
-  update_pmp_white: "never"
-  update_pmp_green: "never"
-  update_pmp_red: "never"
-  update_pmp_orange: "never"
-  update_pmp_yellow: "never"
-  update_pmp_blue: "never"
+  addPMP_white: "103"
   # HUM circuit, who's address is 111
   addHUM: "111"
   # CO2 circuit, who's address is 105
@@ -67,12 +62,12 @@ substitutions:
   # EZO RTD
   update_rtd: "60s"
   # EZO PMP
-  update_pmp_white: "never"
-  update_pmp_green: "never"
-  update_pmp_red: "never"
-  update_pmp_orange: "never"
-  update_pmp_yellow: "never"
-  update_pmp_blue: "never"
+  update_pmp_white: "60s"
+  update_pmp_green: "60s"
+  update_pmp_red: "60s"
+  update_pmp_orange: "60s"
+  update_pmp_yellow: "60s"
+  update_pmp_blue: "60s"
   # EZO HUM
   update_hum: "60s"
   update_button_co2: "60s"
