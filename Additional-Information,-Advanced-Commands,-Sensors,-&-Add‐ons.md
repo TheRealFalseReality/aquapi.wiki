@@ -4,7 +4,11 @@ The temperature probes are dallas one-wire probes, meaning they are little speci
 ## Adding More
 You will need to go into AquaPi's logs when it starts up to get the address of the probes, it'll show the address in the boot part of the logs. Oonce obtained, we can edit the .yaml via ESPHome.
 
-### YAML
+<details>
+<summary>YAML Config</summary>
+
+### Example YAML Config
+
 ```
 substitutions:
   cal_0_2: "0.0"
@@ -136,6 +140,7 @@ number:
       then:
         - component.update: temp_range_2
 ```
+</details>
 
 # EZO-DO - Dissolved Oxygen
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
