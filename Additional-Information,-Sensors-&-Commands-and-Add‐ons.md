@@ -182,11 +182,11 @@ substitutions:
 ## Actions
 `ec_custom_command` - Sends custom command, see documentaion. Result will be shown in repsective `Command Result` entity.  
 `ec_change_address` - Changes I2C Address  
-`ec_read_continous` - Reads the probe for about 60s
+`ec_read_continous` - Reads the probe for about 60s  
 `ec_calibrate_dry` - Calibrates a dry probe  
 `ec_calibrate_high_80000` - Calibrates at 80,000 µS/m  
 `ec_calibrate_low_12880` - Calibrates at 12,880 µS/m    
-`ec_output_all_parameters` - Outputs all parameters to enable all sensor units
+`ec_output_all_parameters` - Outputs all parameters to enable all sensor units  
 
 # EZO-pH - pH
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
@@ -203,7 +203,7 @@ substitutions:
 ## Actions
 `ph_custom_command` - Sends custom command, see documentaion. Result will be shown in repsective `Command Result` entity.  
 `ph_change_address` - Changes I2C Address  
-`ph_read_continous` - Reads the probe for about 60s
+`ph_read_continous` - Reads the probe for about 60s  
 `ph_calibrate_mid_7` - Calibrates at pH 7  
 `ph_calibrate_high_10` - Calibrates at pH 10  
 `ph_calibrate_high_1001` - Calibrates at pH 10.01  
@@ -225,11 +225,11 @@ substitutions:
 ## Actions
 `do_custom_command` - Sends custom command, see documentaion. Result will be shown in repsective `Command Result` entity.  
 `do_change_address` - Changes I2C Address  
-`do_read_continous` - Reads the probe for about 60s
-`do_calibrate_dry` - Calibrates in air
-`do_calibrate_0` - Calibrates at 0% 
-`do_salinity_compensation_35ppt` - Compensates for saltwater at 35ppt
-`do_output_all_parameters` - Outputs all parameters to enable all sensor units
+`do_read_continous` - Reads the probe for about 60s  
+`do_calibrate_dry` - Calibrates in air  
+`do_calibrate_0` - Calibrates at 0%   
+`do_salinity_compensation_35ppt` - Compensates for saltwater at 35ppt  
+`do_output_all_parameters` - Outputs all parameters to enable all sensor units  
 
 # EZO-ORP - Oxidation Reduction Potential
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-orp-ezo)  
@@ -246,8 +246,8 @@ substitutions:
 ## Actions
 `orp_custom_command` - Sends custom command, see documentaion. Result will be shown in repsective `Command Result` entity.  
 `orp_change_address` - Changes I2C Address  
-`orp_read_continous` - Reads the probe for about 60s
-`orp_calibrate_225` - Calibrates at 225mV
+`orp_read_continous` - Reads the probe for about 60s  
+`orp_calibrate_225` - Calibrates at 225mV  
 
 # EZO-PMP - Peristaltic Dosing Pump
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-pump-ezo)  
@@ -256,7 +256,7 @@ substitutions:
 ***NOTE***: **Using `Dose Volume for Time` can fail sometimes. In using the pump to dose 5 gallons over 8 hours, sometimes the pump would stop working and it would needed to be tapped or jostled to get it started again.**  
 ***Try only using the `Dose Volume` methods or Quick Water Change blueprints.***
 
-### Where there a color in the substitution or command, replace with the respective pump color you want to configure.
+### Replace the color in the following commands with the respective pump color you want to configure.
 
 ## Substitutions
 ```
@@ -268,10 +268,10 @@ substitutions:
 
 ## Actions
 `pump_white_change_address` - Changes I2C Address  
-`pump_white_dose_volume` - Dose a specific volume in mL at full flow rate
-`pump_white_dose_volume_time` - Dose a specific volume in mL for a specific time in seconds
-`pump_white_dose_flow_rate_time` - Dose a specific flow rate in mL/s for specific time in seconds
-`pump_white_dose_set_calibration` - Sets calibrated volume
+`pump_white_dose_volume` - Dose a specific volume in mL at full flow rate  
+`pump_white_dose_volume_time` - Dose a specific volume in mL for a specific time in seconds  
+`pump_white_dose_flow_rate_time` - Dose a specific flow rate in mL/s for specific time in seconds  
+`pump_white_dose_set_calibration` - Sets calibrated volume  
 
 ## Setup & Install
 The Pump cases are designed to attach directly onto the AquaPi base product. There are up to 8 removable plugs on the AquaPi, you can remove 2 adjacent ones and insert the pump case into the empty plug holes.  
