@@ -2,7 +2,7 @@
 The temperature probes are dallas one-wire probes, meaning they are little special. They each are assigned an address that you can only get by reading the device's logs once plugged in. Natively, the software only allows for 1 temperature probe so we don't need to get the specific address of a probe when we only have 1 attached, but in some cases, we want more than one.
 
 ## Adding More
-You will need to go into AquaPi's logs to get the address of the probes, once obtained, we can edit the .yaml via ESPHome.
+You will need to go into AquaPi's logs when it starts up to get the address of the probes, it'll show the address in the boot part of the logs. Oonce obtained, we can edit the .yaml via ESPHome.
 
 ### YAML
 ```
