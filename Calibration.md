@@ -15,8 +15,8 @@ This can be a little more complicated. You will need to use ESPHome builder to e
 ### Calibration Guide
 You may need to change the Unit of Measurement in Home Assistant to get Celcius, otherwise convert F to C for this guide.  
 1. Place the temperature probe in boiling water, be careful! Wait 1 - 2 minutes for the sensor to stabilize. Record that temperature, should be closer to 100C.
-2. Do the same for freezing water, in this case, a cup of ice water will work. Wait a few mins for the water to reach freezing. As long as there is a good amount of ice, the temp of the water will be near 0C. Avoid placeing the probe at the bery bottom of the cup, more in the middle. Wait 1 - 2 minutes for the sensor to stabilize. Record that temperature, should be closer to 0C.
-3. Im ESPHome builder, add/edit the corresponding subsitutions for the temperature offsent.  
+2. Do the same for freezing water, in this case, a cup of ice water will work. Wait a few mins for the water to reach freezing. As long as there is a good amount of ice, the temp of the water will be near 0C. Avoid placing the probe at the very bottom of the cup, more in the middle. Wait 1 - 2 minutes for the sensor to stabilize. Record that temperature, should be closer to 0C.
+3. In ESPHome builder, add/edit the corresponding subsitutions for the temperature offsent.  
 Example:  
 ```
 substitutions:
