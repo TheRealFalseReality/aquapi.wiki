@@ -8,7 +8,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 - If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
 - You can now send custom commands to the EZO circuit via actions (Developer Tools -> Actions). See the Atlas Scientific Documentation for each respective probe. For example, `ESPHome: aquapi_XXXXXX_ec_custom_command`, set command to `R` to read the probe, or `Status` to get general status of the circuit. Results will be updated via the entity `sensor.aquapi_XXXXXX_ec_command_result`. I may create a page with all the commands, but for now, use the documentation.
 
-## Dallas Temperature
+## [Dallas Temperature](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#temperature-sensor---dallas)
 This isn't necessary to do, but if you want more accurate results, calibrating can help.
 This can be a little more complicated. You will need to use ESPHome builder to edit your config. You also will need ice water and boiling water. Be careful!
 
@@ -25,7 +25,7 @@ substitutions:
 ```
 4. Restart the AquaPi and compare results with an analog thermometer.
 
-## [EZO-EC - Conductivity](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-ec---conductivity)
+## [EZO-EC - Conductivity](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-ec---conductivity)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ec-ezo)  
 [Documentation](https://files.atlas-scientific.com/EC_EZO_Datasheet.pdf)
 
@@ -39,7 +39,19 @@ substitutions:
 4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ec_command_result` will output `2` if followed above steps.
 5. RECOMMENDED: For more accurate TDS value select `Set TDS Value to NaCl - 0.48` and send the command. Default is 0.54.
 
-## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
+## [EZO-PH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-ph---ph)
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
+[Documentation](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf)
+
+**Send Commands using the button entity: `button.aquapi_XXXXXX_ph_command_send_selected` or by using actions**
+
+### Calibration Guide
+1. Calibrate using Mid(7.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ MID = 7 (WILL RESET CALIBRATION)` and send the command.
+2. Calibrate using Low(4.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ LOW = 4 (WILL RESET CALIBRATION)` and send the command.
+3. Calibrate using High(10.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ HIGH = 10 (WILL RESET CALIBRATION)` and send the command. (Can also use 10.01 solution and corresponding command)
+4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ph_command_result` will output `3` if followed above steps. (Can also calibrate using 2 points, and will output `2`)
+
+## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 [Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
 
@@ -53,19 +65,11 @@ substitutions:
 5. For Saltwater tanks, run the Salinity Compensation Command. `Salinity Compensation @ 35ppt`
 6. Check salinity compensation with command `Salinity Compensation Value`. The entity `sensor.aquapi_XXXXXX_do_command_result` will output `?S,35.0,ppt` if followed step 5 (saltwater tanks).
 
-## [EZO-PH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
-[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
-[Documentation](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf)
+## [EZO-ORP - Oxidation Reduction Potential](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-orp---oxidation-reduction-potential)
+[Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-orp-ezo)  
+[Documentation](https://files.atlas-scientific.com/ORP_EZO_Datasheet.pdf)
 
-**Send Commands using the button entity: `button.aquapi_XXXXXX_ph_command_send_selected` or by using actions**
-
-### Calibration Guide
-1. Calibrate using Mid(7.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ MID = 7 (WILL RESET CALIBRATION)` and send the command.
-2. Calibrate using Low(4.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ LOW = 4 (WILL RESET CALIBRATION)` and send the command.
-3. Calibrate using High(10.0) Solution. Using Entity: `pH - Command Select`, select `Calibrate @ HIGH = 10 (WILL RESET CALIBRATION)` and send the command. (Can also use 10.01 solution and corresponding command)
-4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ph_command_result` will output `3` if followed above steps. (Can also calibrate using 2 points, and will output `2`)
-
-## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
+## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Datasheet](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)  
 You will need a graduated cylinder and water. Assemble the Doser pump with tubes and connect to the AquaPi. You can prime the doser by using the `Dose Continuously` button. With graduated cylinder ready, dose a specific amount of volume into the cylinder and tell the EZO circuit what was actually dosed, then test by dosing a specific amount and see if it was expected.
 
