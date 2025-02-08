@@ -25,7 +25,7 @@ substitutions:
 ```
 
 ## Adding More
-You will need to go into AquaPi's logs when it starts up to get the address of the probes, it'll show the address in the boot part of the logs. Oonce obtained, we can edit the .yaml via ESPHome.
+You will need to go into AquaPi's logs when it starts up to get the address of the probes, it'll show the address in the boot part of the logs. Once obtained, we can edit the .yaml via ESPHome. 
 
 <details>
 <summary>YAML Config</summary>
