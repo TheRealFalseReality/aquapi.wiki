@@ -32,7 +32,7 @@ You will need to go into AquaPi's logs when it starts up to get the address of t
 
 ### Example YAML Config
 
-Replace <DALLAS_ADDRESS_1> and <DALLAS_ADDRESS_2> with the addresses of your sensor, ie. `0x8201204769dfbc28`. You can add more by using unique names and IDs.
+Replace <DALLAS_ADDRESS_1> and <DALLAS_ADDRESS_2> with the addresses of your sensors, ie. `0x8201204769dfbc28` and another for the 2nd one. You can add more by using unique names and IDs.
 ```
 substitutions:
   cal_0_2: "0.0"
