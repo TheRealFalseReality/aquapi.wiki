@@ -10,7 +10,7 @@ For everything mentioned below, you can use the entities in the AquaPi Device un
 
 ## Dallas Temperature
 This isn't necessary to do, but if you want more accurate results, calibrating can help.
-This can be a little more complicated. You will beed to use ESPHome builder to edit your config. You also will need ice water and boiling water. Be careful!
+This can be a little more complicated. You will need to use ESPHome builder to edit your config. You also will need ice water and boiling water. Be careful!
 
 ### Calibration Guide
 You may need to change the Unit of Measurement in Home Assistant to get Celcius, otherwise convert F to C for this guide.  
