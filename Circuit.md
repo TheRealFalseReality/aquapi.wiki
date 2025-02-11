@@ -2,7 +2,8 @@
 [Full Pinout Reference](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)
 
 ## rev3
-TODO - Label DAC, PWM, ADC Pins on board
+- TODO - Label DAC, PWM, ADC Pins on board
+- Switch LEDs
 
 ## rev2 - Current
 ![rev2Schematic](https://github.com/TheRealFalseReality/aquapi/blob/main/assests/image/Schematicv2.png)
