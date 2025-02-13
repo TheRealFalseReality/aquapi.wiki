@@ -33,13 +33,15 @@ substitutions:
   # PMP White, who's default address is 103
   addPMP_white: "103"
   # PMP Red - Waste Water
-  addPMPWaste: "108"
+  addPMP_red: "108"
   # PMP Green - Clean Water
-  addPMPClean: "109"
+  addPMP_green: "109"
   # PMP Orange
   addPMP_orange: "110"
   # PMP Blue
-  addPMP_blue: "112"
+  addPMP_blue: "106"
+  # PMP Yellow
+  addPMP_yellow: "104"
   # HUM circuit, who's address is 111
   addHUM: "111"
   # CO2 circuit, who's address is 105
