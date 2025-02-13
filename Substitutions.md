@@ -24,18 +24,26 @@ substitutions:
   addPH: "99"
   # EC circuit, who's address is 100
   addEC: "100"
+  # ORP circuit, who's address is 98
+  addORP: "98"
   # DO circuit, who's address is 97
   addDO: "97"
   # RTD circuit, who's address is 102
   addRTD: "102"
-  # PMP circuit, who's default address is 103
+  # PMP White, who's default address is 103
   addPMP_white: "103"
+  # PMP Red - Waste Water
+  addPMPWaste: "108"
+  # PMP Green - Clean Water
+  addPMPClean: "109"
+  # PMP Orange
+  addPMP_orange: "110"
+  # PMP Blue
+  addPMP_blue: "112"
   # HUM circuit, who's address is 111
   addHUM: "111"
   # CO2 circuit, who's address is 105
   addCO2: "105"
-  # ORP circuit, who's address is 98
-  addORP: "98"
 
   # Calibration variables
   # 0C using Ice Water; 100C using Boiling Water  
