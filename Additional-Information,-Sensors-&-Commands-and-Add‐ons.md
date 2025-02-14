@@ -3,7 +3,7 @@
 Method 1 - Use `XX_change_address` action.  
 Method 2 - Use `XX_custom_command` action and command `I2C, XXX`  
 
-Next, tell the mucrocontroller to listen to new address. Change the repsective EZO sensor adrreess (ie. `addPH: "99"`) substituion in ESPHome Builder to the new address, or create a whole new sensor like if adding another pH sensor. 
+Next, tell the microcontroller to listen to new address. Change the repsective EZO sensor adrreess (ie. `addPH: "99"`) substituion in ESPHome Builder to the new address, or create a whole new sensor like if adding another pH sensor. 
 
 # Temperature Sensor - Dallas
 The temperature probes are dallas one-wire probes, meaning they are little special. They each are assigned an address that you can only get by reading the device's logs once plugged in. Natively, the software only allows for 1 temperature probe so we don't need to get the specific address of a probe when we only have 1 attached, but in some cases, we want more than one.
