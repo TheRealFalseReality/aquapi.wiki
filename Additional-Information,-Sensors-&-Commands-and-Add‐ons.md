@@ -290,7 +290,7 @@ The default address for the EZO-Pump is `103` but I wanted to support all 6 colo
 **Blue** - 106  
 
 ### Home Assistant Aliases
-**White** - *Pump*  
+**White** - *Pump White*  
 **Red** - *Pump Waste*  
 **Green** - *Pump Clean*  
 **Orange** - *Pump Orange*  
