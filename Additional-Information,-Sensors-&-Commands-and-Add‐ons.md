@@ -6,7 +6,7 @@ Method 2 - Use `XX_custom_command` action and command `I2C, XXX`
 Next, tell the microcontroller to listen to new address. Change the repsective EZO sensor adrreess (ie. `addPH: "99"`) substituion in ESPHome Builder to the new address, or create a whole new sensor like if adding another pH sensor. 
 
 # Temperature Sensor - Dallas
-The temperature probes are dallas one-wire probes, meaning they are little special. They each are assigned an address that you can only get by reading the device's logs once plugged in. Natively, the software only allows for 1 temperature probe so we don't need to get the specific address of a probe when we only have 1 attached, but in some cases, we want more than one.
+The temperature probes are dallas one-wire probes, meaning they are little special. They each are assigned an address that you can only get by reading the device's logs once plugged in. Natively, the software only allows for 1 temperature probe so we don't need to get the specific address of a probe hen we only have 1 attached, but in some cases, we want more than one.
 
 ## Substitutions
 ```
@@ -319,10 +319,10 @@ By default, the camera is in low resolution (640x480) which allows for a higher 
 Using the [ESPHome](https://www.home-assistant.io/integrations/esphome/) add-on, try this configuration:
 ```
 esp32_camera:
-  resolution: 2560x1920
   jpeg_quality: 10
   # vertical_flip: false
   # horizontal_mirror: false
+  # resolution: 720x1280 # NOT RECOMMENDED
 ```
 If you want to stream it to an NVR like MotionEye or Frigate:
 ```
