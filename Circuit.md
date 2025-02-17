@@ -11,7 +11,7 @@
 ## rev1  
 ![Schematic](https://github.com/TheRealFalseReality/aquapi/blob/3e92bbdffd78b12b43e8b0beea180099272db8ca/assests/image/Schematic.png)  
 
-# Pinout
+# Pinout Reference
 | Pheonix Block | Pins | ESP-32 Pin(s) | Protocol          | AquaPi Function                | Note                                             |
 | ------------- | ---- | ------------- | ----------------- | ------------------------------ | ------------------------------------------------ |
 | Temperature1  | 3    | D16           | One-Wire          | Temperature Sensors            | Dallas ds18b20                                   |
