@@ -1,5 +1,5 @@
 # [AquaPi for ESPHome](./)
-<img src="https://github.com/user-attachments/assets/94efd9d2-fbf9-46a2-8282-67d84aa8719c" alt="drawing" align="left" width="120"/>
+<img src="https://github.com/TheRealFalseReality/aquapi/blob/main/assets/image/AquaPi%20Logo%20Blue.png" alt="drawing" align="left" width="120"/>
 
 The Aquarium meets the Smart Home!
 
