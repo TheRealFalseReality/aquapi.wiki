@@ -278,6 +278,14 @@ substitutions:
 The Pump cases are designed to attach directly onto the AquaPi base product. There are up to 8 removable plugs on the AquaPi, you can remove 2 adjacent ones and insert the pump case into the empty plug holes.  
 Plug into Red label cable of the AquaPi, this is the I2C connection for various EZO circuits. Test that the pump is connected by using the corresponding `Dose Continuously` button, then use the `Stop Dosing` button to stop it.
 
+## Add Other Pumps
+```
+packages:
+  TheRealFalseReality.ezo_pmp_blue: github://TheRealFalseReality/aquapi/common/ezo_pmp_blue.yaml@main
+  TheRealFalseReality.ezo_pmp_orange: github://TheRealFalseReality/aquapi/common/ezo_pmp_orange.yaml@main
+  TheRealFalseReality.ezo_pmp_yellow: github://TheRealFalseReality/aquapi/common/ezo_pmp_yellow.yaml@main
+```
+
 ## Config
 ### Default Address  
 The default address for the EZO-Pump is `103` but I wanted to support all 6 colors Atlas Scientific supplies so I changed the address based on specific colors.  
