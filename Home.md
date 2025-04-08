@@ -25,14 +25,21 @@ Why use AquaPi?
 ### **[Buy Now!](https://www.capitalcityaquatics.com/store/p/aquapi-wmgdj)**
 
 ## Demo
-| [**Try out the AquaPi Demo!**](https://thefalsehome.duckdns.org/dashboard-aquariums/overview?hide_sidebar&hide_header&hide_search&hide_assistant&block_context_menu&hide_notifications&hide_dialog_light_actions&hide_dialog_climate_actions&hide_dialog_media_actions&hide_dialog_camera_actions&hide_dialog_timer_actions&hide_edit_dashboard&hide_refresh&hide_dialog_history_show_more&hide_dialog_logbook_show_more&hide_dialog_header_action_items) | Username: ***AquaPi*** <br>  Password: ***aquapi***  |
-| ------------- | ------------- |
+[**Try out the AquaPi Demo!**](https://www.capitalcityaquatics.com/store#storelivedemo)
 
-| ![PXL_20230529_200205979](https://github.com/TheRealFalseReality/aquapi/assets/106857076/1ebcddb2-d481-48f0-9136-ca698cbe1889) | ![PXL_20240224_022516268~2](https://github.com/TheRealFalseReality/aquapi/assets/106857076/db50c972-2bbd-4c9f-9f62-fa6e62f41cf3) |
-|--------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/55a075f4-0c2d-4bb9-b1b6-1e03be27b56c" alt="aquapi"/>
+    </td>
+    <td>
+      <img src="https://github.com/TheRealFalseReality/aquapi/assets/106857076/db50c972-2bbd-4c9f-9f62-fa6e62f41cf3" alt="board" width="1080"/>
+    </td>
+  </tr>
+</table>
 
 UI
-| ![Screenshot 2024-02-22 000808](https://github.com/TheRealFalseReality/aquapi/assets/106857076/e985df09-6e08-474d-aa9c-b4e803a5c20c) | ![Screenshot 2024-02-22 001408](https://github.com/TheRealFalseReality/aquapi/assets/106857076/a430aabc-2c28-43e7-9779-3c5c04c4b7db)  |
+| <img src="https://github.com/user-attachments/assets/e9739156-da02-4392-9347-12d4bca49f1b" alt="dashboard"/> | ![Screenshot 2024-02-22 001408](https://github.com/TheRealFalseReality/aquapi/assets/106857076/a430aabc-2c28-43e7-9779-3c5c04c4b7db)  |
 | ------------- | ------------- |
 
 ## Hardware Used
