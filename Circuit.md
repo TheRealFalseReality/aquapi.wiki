@@ -4,6 +4,9 @@
 ## rev2 - Current  
 ![rev2Schematic](https://github.com/TheRealFalseReality/aquapi/blob/main/assets/image/Schematicv2.png)  
 
+  
+![Screenshot 2025-04-13 125249](https://github.com/user-attachments/assets/1446ceac-1ec6-408c-948d-a9694477081b)
+
 ## rev1  
 ![Schematic](https://github.com/TheRealFalseReality/aquapi/blob/3e92bbdffd78b12b43e8b0beea180099272db8ca/assests/image/Schematic.png)  
 
