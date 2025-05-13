@@ -1,4 +1,6 @@
 # Circuit Diagram
+[**Buy the Board**](https://www.capitalcityaquatics.com/store/p/aquapi-circuit-board)  
+
 [Full Pinout Reference](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)
 
 ## rev2 - Current  
