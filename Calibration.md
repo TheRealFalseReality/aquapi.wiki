@@ -35,7 +35,7 @@ substitutions:
 1. Using Entity: `EC - Command Select`, select `Output Units - All (Default)` and send the command.
 2. Calibrate  0 µS/cm, aka dry. Select `Calibrate @ DRY (WILL RESET CALIBRATION)`.
 3. Calibrate at 12,880 µS/cm, aka Low. Select `Calibrate @ LOW = 12880 (WILL RESET CALIBRATION)`. Note: Readings will **NOT** change.
-3. Calibrate at 80,000 µS/cm, aka High. Select `Calibrate @ HIGH = 80000 (WILL RESET CALIBRATION)`.
+3. Calibrate at 80,000 µS/cm, aka High. Select `Calibrate @ HIGH = 80000 (WILL RESET CALIBRATION)`. Readings will change.
 4. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_ec_command_result` will output `2` if followed above steps.
 5. RECOMMENDED: For more accurate TDS value select `Set TDS Value to NaCl - 0.48` and send the command. Default is 0.54.
 
