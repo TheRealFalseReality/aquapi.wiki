@@ -1,5 +1,5 @@
 # Circuit Diagram
-**Current Issue! The AquaPi will not boot when the `Binary 2` sensor is `ON`. Physically remove the sensor, boot the AquaPi, and re-attach.**
+**Current Issue! The AquaPi will not boot when the `Binary 2` sensor is `ON`. Physically remove the sensor, boot the AquaPi, and re-attach.**  
 [**Buy the Board**](https://www.capitalcityaquatics.com/store/p/aquapi-circuit-board)  
 
 [Full Pinout Reference](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)
