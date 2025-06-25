@@ -3,7 +3,7 @@ Tips:
 - These instructions assume you are using the Home Assistant UI or ESPHome Web Server.
 For everything mentioned below, you can use the entities in the AquaPi Device under Integrations in Home Assistant. There is a selector entity you use to select the command, and also a button to send that command. There is an entity that reads the output of that command.  
 - You can also use actions under Developer Tools in Home Assistant to send specific calibration commands.
-- For probe calibration, always rinse off probe with RO or distilled water after using each calibration solution, shake well to release any air bubbles, and wait for reading to stabilize for at least 30 seconds before calibrating each step.
+- For probe calibration, always rinse off probe with RO or distilled water after using each calibration solution, shake well to release any air bubbles, and wait for readings to stabilize for at least 30 seconds before calibrating each step.
 - Add the cards at the end of this page for easier access to specific entities for calibration.
 - If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
 - You can now send custom commands to the EZO circuit via actions (Developer Tools -> Actions). See the Atlas Scientific Documentation for each respective probe. For example, `ESPHome: aquapi_XXXXXX_ec_custom_command`, set command to `R` to read the probe, or `Status` to get general status of the circuit. Results will be updated via the entity `sensor.aquapi_XXXXXX_ec_command_result`. I may create a page with all the commands, but for now, use the documentation.
@@ -68,6 +68,13 @@ substitutions:
 ## [EZO-ORP - Oxidation Reduction Potential](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-orp---oxidation-reduction-potential)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-orp-ezo)  
 [Documentation](https://files.atlas-scientific.com/ORP_EZO_Datasheet.pdf)
+
+Calibrate about once per year
+**Send Commands using the button entity: `button.aquapi_XXXXXX_orp_command_send_selected` or by using actions**
+
+### Calibration Guide
+1. Calibrate using 225mV Solution. Using Entity: `Calibrate @ 225 mV (WILL RESET CALIBRATION)` and send the command.
+2. Check calibration with command `Check Calibration`. The entity `sensor.aquapi_XXXXXX_orp_command_result` will output `1` if followed above steps.
 
 ## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Datasheet](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)  
