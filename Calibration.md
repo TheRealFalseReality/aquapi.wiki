@@ -69,7 +69,7 @@ substitutions:
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-orp-ezo)  
 [Documentation](https://files.atlas-scientific.com/ORP_EZO_Datasheet.pdf)
 
-Calibrate about once per year
+Calibrate about once per year  
 **Send Commands using the button entity: `button.aquapi_XXXXXX_orp_command_send_selected` or by using actions**
 
 ### Calibration Guide
