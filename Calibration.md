@@ -53,7 +53,8 @@ substitutions:
 
 ## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
-[Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)
+[Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)  
+Entities are `disabled_by_default`, enable them in Home Assistant UI.  
 
 **Send Commands using the button entity: `button.aquapi_XXXXXX_do_command_send_selected` or by using actions**
 
@@ -78,6 +79,7 @@ Calibrate about once per year
 
 ## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Datasheet](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)  
+Entities are `disabled_by_default`, enable them in Home Assistant UI.  
 You will need a graduated cylinder and water. Assemble the Doser pump with tubes and connect to the AquaPi. You can prime the doser by using the `Dose Continuously` button. With graduated cylinder ready, dose a specific amount of volume into the cylinder and tell the EZO circuit what was actually dosed, then test by dosing a specific amount and see if it was expected.
 
 ### Calibration Guide
@@ -86,6 +88,12 @@ You will need a graduated cylinder and water. Assemble the Doser pump with tubes
 3. Input the actual amount dosed into the same `Volume to Dose` input number field above. Example: 6.4 mL was dosed, input `6.4` into the number field.
 4. Press the `Set Calibration Volume` button to save the amount for calibration. This will save it to the corresponding EZO-PMP cicuit.
 5. Test by inputting a specific amount into the `Volume to Dose` input number field and `Dose Volume` into the cylinder. Repeat steps above if inaccurate.
+
+## [EZO-CO2 - Carbon Dioxide]
+[Store Link]
+[Documentation]
+
+Entities are `disabled_by_default`, enable them in Home Assistant UI.  
 
 # Example Cards for Calibration
 
