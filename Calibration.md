@@ -1,12 +1,12 @@
 # AquaPi EZO Circuits Calibration Instructions  
-Tips:
-- These instructions assume you are using the Home Assistant UI or ESPHome Web Server.
+> [!TIP]
+>- These instructions assume you are using the Home Assistant UI or ESPHome Web Server.
 For everything mentioned below, you can use the entities in the AquaPi Device under Integrations in Home Assistant. There is a selector entity you use to select the command, and also a button to send that command. There is an entity that reads the output of that command.  
-- You can also use actions under Developer Tools in Home Assistant to send specific calibration commands.
-- For probe calibration, always rinse off probe with RO or distilled water after using each calibration solution, shake well to release any air bubbles, and wait for readings to stabilize for at least 30 seconds before calibrating each step.
-- Add the cards at the end of this page for easier access to specific entities for calibration.
-- If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
-- You can now send custom commands to the EZO circuit via actions (Developer Tools -> Actions). See the Atlas Scientific Documentation for each respective probe. For example, `ESPHome: aquapi_XXXXXX_ec_custom_command`, set command to `R` to read the probe, or `Status` to get general status of the circuit. Results will be updated via the entity `sensor.aquapi_XXXXXX_ec_command_result`. I may create a page with all the commands, but for now, use the documentation.
+>- You can also use actions under Developer Tools in Home Assistant to send specific calibration commands.
+>- For probe calibration, always rinse off probe with RO or distilled water after using each calibration solution, shake well to release any air bubbles, and wait for readings to stabilize for at least 30 seconds before calibrating each step.
+>- Add the cards at the end of this page for easier access to specific entities for calibration.
+>- If your device isn’t recognizing the EZO Circuit, open it up and make sure the white connector from the wire is properly secured. This can sometimes come loose.
+>- You can now send custom commands to the EZO circuit via actions (Developer Tools -> Actions). See the Atlas Scientific Documentation for each respective probe. For example, `ESPHome: aquapi_XXXXXX_ec_custom_command`, set command to `R` to read the probe, or `Status` to get general status of the circuit. Results will be updated via the entity `sensor.aquapi_XXXXXX_ec_command_result`. I may create a page with all the commands, but for now, use the documentation.
 
 ## [Dallas Temperature](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#temperature-sensor---dallas)
 This isn't necessary to do, but if you want more accurate results, calibrating can help.
@@ -54,7 +54,8 @@ substitutions:
 ## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 [Documentation](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)  
-Entities are `disabled_by_default`, enable them in Home Assistant UI.  
+> [!NOTE]  
+>These entities are `disabled_by_default`, enable them in Home Assistant UI.  
 
 **Send Commands using the button entity: `button.aquapi_XXXXXX_do_command_send_selected` or by using actions**
 
@@ -79,8 +80,11 @@ Calibrate about once per year
 
 ## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
 [Datasheet](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)  
-Entities are `disabled_by_default`, enable them in Home Assistant UI.  
-You will need a graduated cylinder and water. Assemble the Doser pump with tubes and connect to the AquaPi. You can prime the doser by using the `Dose Continuously` button. With graduated cylinder ready, dose a specific amount of volume into the cylinder and tell the EZO circuit what was actually dosed, then test by dosing a specific amount and see if it was expected.
+> [!NOTE]  
+>These entities are `disabled_by_default`, enable them in Home Assistant UI.  
+
+> [!TIP]
+> You will need a graduated cylinder and water. Assemble the Doser pump with tubes and connect to the AquaPi. You can prime the doser by using the `Dose Continuously` button. With graduated cylinder ready, dose a specific amount of volume into the cylinder and tell the EZO circuit what was actually dosed, then test by dosing a specific amount and see if it was expected. Read the Datasheet (above) for more detail.
 
 ### Calibration Guide
 1. Input a specific amount into the `Volume to Dose` input number field. Example: `8`, this may dose around 8 mL of liquid.
@@ -92,8 +96,8 @@ You will need a graduated cylinder and water. Assemble the Doser pump with tubes
 ## [EZO-CO2 - Carbon Dioxide]
 [Store Link]
 [Documentation]
-
-Entities are `disabled_by_default`, enable them in Home Assistant UI.  
+> [!NOTE]  
+>These entities are `disabled_by_default`, enable them in Home Assistant UI. 
 
 # Example Cards for Calibration
 
