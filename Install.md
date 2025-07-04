@@ -1,6 +1,6 @@
 # Install Instructions
 ## From Install Page
-Use the [GitHub](https://therealfalsereality.github.io/aquapi/#installation) pages to install software onto your AquaPi device via USB.  
+Use the [GitHub](https://therealfalsereality.github.io/aquapi/#installation) pages, scroll down to **Install** then click the blue **Connect** button to install software onto your AquaPi device via USB (Desktop Chrome browser only).  
 ## From Releases
 Use [Releases](https://github.com/TheRealFalseReality/aquapi/releases) for a .bin and install via [ESPHome Web](https://web.esphome.io/).  
 ## From Source
@@ -11,7 +11,8 @@ If you do not want the last 5 digits of the MAC Address to be appended:
 ```
 name_add_mac_suffix: true
 ```
-Using source code, you can also customize anything and add your own sensors! Make it your own!
+> [!TIP]
+> Using source code, you can also customize anything and add your own sensors! Make it your own!
 
 ## YAML Method
 Copy the following code. Replace your exising yaml code for your ESP32 device, while keeping your wifi secrets and encrytion key it added when creating the deivce 
