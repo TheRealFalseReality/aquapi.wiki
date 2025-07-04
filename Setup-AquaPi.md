@@ -1,11 +1,15 @@
 # Setup Instructions
 
 ## Connect Sensors
-All sensors and their respective connectors are color-coded:  
-**Green** is for the Dallas Temperature Probe(s), up to 2 with an additional Y-cable.  
-**Blue/Yellow** is for the Optical Sensors, each connected to the supplied Y-cable.  
-**Red** is for all I2C sensors, all EZO sensors will connect to this, multiple via additional Y-cables.  
-**White** is for optional sensors, such as additional optical sensors. Also connected to DAC Pins for other/future uses.  
+> [!NOTE]  
+> All sensors and their respective connectors are color-coded:  
+>* **Green** is for the Dallas Temperature Probe(s), up to 2 with an additional Y-cable.  
+>* **Blue/Yellow** is for the Optical Sensors, each connected to the supplied Y-cable.  
+>* **Red** is for all I2C sensors, all EZO sensors will connect to this, multiple via additional Y-cables.  
+>* **White** is for optional sensors, such as additional optical sensors. Also connected to DAC Pins for other/future uses.  
+
+> [!WARNING]  
+> **The AquaPi will not boot when the `Binary 2` sensor is `ON`. Physically remove the sensor, boot the AquaPi, and re-attach.** This is not important unless you attach your own sensors.  
 
 ## Home Assistant
 1. Install and power on the Home Assistant device. Connect it via an ethernet cable.  
@@ -24,7 +28,9 @@ homeassistant.local:8123
 ### Connect AquaPi to Wifi
 4. Power on the AquaPi and connect to Wifi:    
 On your Phone, connect to the Wifi Network `aquapi-xxxxxx`  
-*Note the name of the wifi, it macthes your devices name*  
+> [!NOTE]  
+> **The name of the wifi matches your devices name**  
+
 Select your Wifi ID, and enter your Wifi password  
 
  |  ![Screenshot_20230812-234153EDIT](https://github.com/TheRealFalseReality/aquapi/assets/106857076/05102f18-1a1d-4adf-a315-25eeca75935e) | ![Screenshot_20230812-234744EDIT](https://github.com/TheRealFalseReality/aquapi/assets/106857076/4d34a64f-33a5-4af8-8d4a-6eee95dd91c6) |
@@ -38,7 +44,8 @@ You can click the buttom below to go there automatically:
 ![Screenshot_20230813-141349](https://github.com/TheRealFalseReality/aquapi/assets/106857076/c604c261-1f69-417d-af91-be212a6ead35) 
 
 6. Choose `Configure` under the device named `AquaPi XXXXXX` and follow to promts to add it your Home Assistant frontend.   
-*Notice the name matches the Wifi name you connected to earlier*  
+> [!NOTE]  
+> Notice the name matches the Wifi name you connected to earlier  
 The Blue LED on the AquaPi should stop flashing when connected to Home Assistant.
 
 | ![Screenshot_20230813-141640](https://github.com/TheRealFalseReality/aquapi/assets/106857076/338765f1-fed4-41fb-848b-873081df067d) | ![AScreenshot_20230813SD144346](https://github.com/TheRealFalseReality/aquapi/assets/106857076/46bb5ef7-a34f-4778-9715-efb512ed3b04)|
@@ -61,7 +68,11 @@ Click on it, follow the promts and enter your Wifi credentials, and click `Insta
 ## Update
 Update AquaPi Firmware by Using ESPHome, clicking on the 3-dots under your device, and choosing `Install`. It will pull the latest code from the GitHub repository. This method will preserve any custom changes you made to the yaml config.  
 
-You can also update to the latest published release ([Releases](https://github.com/TheRealFalseReality/aquapi/releases)) via Home Assistant frontend by using the `Update Firmware` button. This will install the latest published released firmware, regardless of installed version, with the default configuration. Your custom yaml config code will be wiped, but if you use ESPHome, your custom .yaml file will be untouched.
+> [!TIP]
+> You can also update to the latest published  [**Release**](https://github.com/TheRealFalseReality/aquapi/releases) via Home Assistant frontend by using the `Update Firmware` button.  
+
+> [!IMPORTANT]  
+> When updating the AquaPi via Home Assistant or the `Update Firmware` button, the device will be restored to its factory default settings. This action may require you to re-provision the device to your Wi-Fi network. To preserve any custom configurations, please use the ESPHome Builder to perform the firmware update instead.
 
 <details>
 <summary>See Screenshot</summary>
