@@ -69,7 +69,7 @@ Click on it, follow the promts and enter your Wifi credentials, and click `Insta
 Update AquaPi Firmware by Using ESPHome, clicking on the 3-dots under your device, and choosing `Install`. It will pull the latest code from the GitHub repository. This method will preserve any custom changes you made to the yaml config.  
 
 > [!TIP]
-> You can also update to the latest published  [**Release**](https://github.com/TheRealFalseReality/aquapi/releases) via Home Assistant frontend by using the `Update Firmware` button.  
+> You can also update to the latest published  [**Release**](https://github.com/TheRealFalseReality/aquapi/releases) via Home Assistant frontend by using the `Update Firmware` button. Also, when there is a an update available, Home Assistant will be notified. Read more below:
 
 > [!IMPORTANT]  
 > When updating the AquaPi via Home Assistant or the `Update Firmware` button, the device will be restored to its factory default settings. This action may require you to re-provision the device to your Wi-Fi network. To preserve any custom configurations, please use the ESPHome Builder to perform the firmware update instead.
