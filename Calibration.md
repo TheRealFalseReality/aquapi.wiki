@@ -1,5 +1,5 @@
 # AquaPi EZO Circuits Calibration Instructions  
-> [!TIP]
+> [!NOTE]
 >- These instructions assume you are using the Home Assistant UI or ESPHome Web Server.
 For everything mentioned below, you can use the entities in the AquaPi Device under Integrations in Home Assistant. There is a selector entity you use to select the command, and also a button to send that command. There is an entity that reads the output of that command.  
 >- You can also use actions under Developer Tools in Home Assistant to send specific calibration commands.
