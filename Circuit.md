@@ -1,6 +1,4 @@
 # Circuit Diagram
-> [!WARNING]  
-> **The AquaPi will not boot when the `Binary 2` sensor is `ON`. Physically remove the sensor, boot the AquaPi, and re-attach.**  
 
 [**Buy the Board**](https://www.capitalcityaquatics.com/store/p/aquapi-circuit-board)  
 
