@@ -123,14 +123,14 @@ Calibrating the temperature sensor is optional but can improve accuracy.
 
 ### Calibration Steps
 1. **Set Initial Volume**:  
-   - Enter a specific value (e.g., `8`) into the `Volume to Dose` input field.
+   - Enter a specific value (e.g., `10`) into the `Volume to Dose` input field.
    - Use the `Dose Volume` button to dispense the liquid into the graduated cylinder.
 2. **Measure Dispensed Volume**:
-   - Measure the actual dispensed volume (e.g., it might be 6.4 mL).
-   - Input the measured value (e.g., `6.4`) into the `Volume to Dose` field.
+   - Measure the actual dispensed volume (e.g., it might be 8.4 mL).
+   - Input the measured value (e.g., `8.4`) into the `Volume to Dose` field.
    - Press the `Set Calibration Volume` button to save this calibration.
 3. **Test Calibration**:
-   - Enter another value into `Volume to Dose` (e.g., `10`) and test the pump using the `Dose Volume` button.
+   - Enter a value into `Volume to Dose` (e.g., `10`) and test the pump using the `Dose Volume` button.
    - If the dispensed amount is inaccurate, repeat the steps above to refine calibration.
 
 ---
