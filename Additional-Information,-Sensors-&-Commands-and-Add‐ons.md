@@ -25,10 +25,7 @@ substitutions:
 ```
 
 ## Adding More Temperature Sensors
-You will need to go into AquaPi's logs when it starts up to get the address of the probes, it'll show the address in the boot part of the logs. Once obtained, we can edit the .yaml via ESPHome. 
-
-<details>
-<summary>YAML Config (Click to Expand)</summary>
+You can daisy-chain as many as the board can handle. However, the software is setup to support 2. You can add more if needed.
 
 ### Example YAML Config
 
