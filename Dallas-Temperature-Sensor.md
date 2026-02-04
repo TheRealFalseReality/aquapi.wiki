@@ -87,3 +87,10 @@ The index order is determined by the 1-Wire bus discovery process. If you need c
 
 - [ESPHome Dallas Temperature Sensor](https://esphome.io/components/sensor/dallas.html)
 - [DS18B20 Datasheet](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
+
+## Add More
+- Add this package to add 2 more:
+```
+packages:
+  TheRealFalseReality.temperature_dallas_index_additional: github://TheRealFalseReality/aquapi/common/temperature_dallas_index_additional.yaml
+```
