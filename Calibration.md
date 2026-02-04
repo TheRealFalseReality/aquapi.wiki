@@ -116,7 +116,8 @@ Calibrating the temperature sensor is optional but can improve accuracy.
 ---
 
 ## [EZO-PMP - Peristaltic Dosing Pump](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-pmp---peristaltic-dosing-pump)
-- [Datasheet](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf)  
+- [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-pump-ezo)  
+- [Documentation](https://files.atlas-scientific.com/EZO_PMP_Datasheet.pdf) 
 
 > [!TIP]
 > Set up the dosing pump with tubing and a graduated cylinder. Prime the pump with the `Dose Continuously` button before starting calibration.
