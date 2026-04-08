@@ -3,4 +3,4 @@
 
 The Aquarium meets the Smart Home!
 
-**Click the links to view a specific page** 
+**Click the links to the right view a specific page** 
