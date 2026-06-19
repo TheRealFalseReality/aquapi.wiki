@@ -17,45 +17,21 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 
 ---
 
-## [Dallas Temperature](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#temperature-sensor---dallas)
-Calibrating the temperature sensor is optional but can improve accuracy.
-
-### Calibration Materials
-- **Ice water** (use a cup with plenty of ice).
-- **Boiling water** (exercise caution to prevent burns).
-
-### Calibration Steps
-1. **Boiling Water Calibration**:
-   - Place the temperature probe in boiling water.
-   - Wait 1–2 minutes for stabilization.
-   - **Record the temperature**, which should read close to 100°C (adjust for altitude if necessary).
-2. **Freezing Water Calibration**:
-   - Submerge the probe in ice water (ensure good ice coverage).
-   - Position the probe in the middle of the cup, not touching the sides or bottom.
-   - Wait 1–2 minutes for stabilization.
-   - **Record the temperature**, which should read close to 0°C.
-3. **Configure ESPHome Offsets**:
-   - Edit your ESPHome configuration file to adjust the recorded offsets:
-     ```yaml
-     substitutions:
-       cal_0: "Recorded Freezing Temp (e.g., 2.0)"
-       cal_100: "Recorded Boiling Temp (e.g., 97.0)"
-     ```
-   - Restart the AquaPi and compare readings with an analog thermometer.
-
----
-
 ## [EZO-EC - Conductivity](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-ec---conductivity)
 - [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ec-ezo)  
 - [Datasheet](https://files.atlas-scientific.com/EC_EZO_Datasheet.pdf)  
+> [!NOTE]
+>- **Never do a blind calibration!** Issuing a calibration command before the readings stabilize will result in drifting readings.
 
 ### Calibration Steps
 1. **Set Output Units**:  
    Use the entity `EC - Command Select` to select `Output Units - All (Default)` and press the "Send Command" button.
 2. **Dry Calibration @ 0 µS/cm**:  
-   Select and send the `Calibrate @ DRY` command. This will reset all previous calibrations.
+   - Take continuous readings until they stabilize.
+   - Select and send the `Calibrate @ DRY` command. This will reset all previous calibrations.
 3. **Low Calibration @ 12,880 µS/cm**:  
-   Select and send the `Calibrate @ LOW = 12880` command. Note: Readings do not change after this step.
+   - Take continuous readings until they stabilize.
+   - Select and send the `Calibrate @ LOW = 12880` command. Note: Readings do not change after this step.
 4. **High Calibration @ 80,000 µS/cm**:  
    Select and send the `Calibrate @ HIGH = 80000` command. Readings will update after this step.
 5. **Verify Calibration**:   
@@ -63,19 +39,30 @@ Calibrating the temperature sensor is optional but can improve accuracy.
 6. **TDS Value Adjustment (Recommended)**:  
    Select and send `Set TDS Value to NaCl - 0.48` for more accurate results when measuring Total Dissolved Solids.
 
+<img width="741" height="962" alt="Screenshot 2026-06-19 192106" src="https://github.com/user-attachments/assets/429bc6c5-69bf-49cf-bb8c-d99991ae2547" />
+<img width="1504" height="959" alt="Screenshot 2026-06-19 192113" src="https://github.com/user-attachments/assets/53ebf246-c9a7-4620-a156-00889a4f329f" />
+
+
 ---
 
 ## [EZO-PH - pH](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-ph---ph)
 - [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ph-ezo-circuit-probe)  
 - [Datasheet](https://files.atlas-scientific.com/pH_EZO_Datasheet.pdf)  
 
+> [!NOTE]
+>- **Avoid extended stabilization time.** Letting the probes pre-calibrtion readings stabilize over an extended period will cause your calibrated readings to take a long time to stabilize. Avoid frequent recalibrations.
+
 ### Calibration Steps
+
 1. **Midpoint Calibration (7.0 pH solution)**:
+   - Take continuous readings until they stabilize.
    - Use `pH - Command Select`.
    - Select and send the `Calibrate @ MID = 7` command.
 2. **Low Calibration (4.0 pH solution)**:
+   - Take continuous readings until they stabilize.
    - Select and send the `Calibrate @ LOW = 4` command.
 3. **High Calibration (10.0 pH solution)**:
+   - Take continuous readings until they stabilize.
    - Select and send the `Calibrate @ HIGH = 10` command.
    - Alternatively, you may use a `10.01` solution and corresponding command if available.
 4. **Verify Calibration**:
@@ -84,20 +71,29 @@ Calibrating the temperature sensor is optional but can improve accuracy.
      - `2` for a two-point calibration (Low + Mid).
      - `3` for a three-point calibration (Low, Mid, High).
 
+<img width="750" height="938" alt="Screenshot 2026-06-19 191101" src="https://github.com/user-attachments/assets/2c54e830-6033-4520-b50a-78c89ad9a79c" />
+
+
 ---
 
 ## [EZO-DO - Dissolved Oxygen](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-do---dissolved-oxygen)
 - [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-do-ezo)  
 - [Datasheet](https://files.atlas-scientific.com/DO_EZO_Datasheet.pdf)  
 
+> [!NOTE]
+>- The dissolved oxygen probe reacts with oxygen in the water, the more oxygen it reacts with the more the probe is depleted of its electrolyte solution. Typically a dissolved oxygen probe will last ~2 years before the electrolyte is depleted (results will vary). When the electrolyte is depleted, the probe will read very low numbers. Best practice is to replace the electrolyte solution and HDPE membrane every 1 – 2 years.
+> [!TIP]
+>- **Confirm the D.O. probe is working correctly.** Take readings in air first: over 10 mg/L
+
 ### Calibration Steps
 1. **Set Output Units**:  
    Use the `DO - Command Select` entity to select `Output Units - All (Default)` and press the "Send Command" button.
 2. **Low Calibration (0 mg/L or 0% O₂)**:
    - Submerge the sensor probe in 0 mg/L solution.
-   - Take continuous  readings until they reach zero. If the readings to not reach zero after four hours, calibrate to zero anyway. 
+   - Take continuous readings until they reach zero. If the readings to not reach zero after four hours, calibrate to zero anyway. 
    - Select and send `Calibrate @ 0%` command for the circuit to recognize the zero-point calibration.
 3. **Air Calibration (9.09 mg/L)**:
+   - Take continuous readings until they stabilize.
    - Select and send the `Calibrate @ DRY` command (in the open air, at sea level). This will reset all previous calibrations.
 4. **Verify Calibration**:
    - Select and send the `Check Calibration` command.
@@ -106,19 +102,28 @@ Calibrating the temperature sensor is optional but can improve accuracy.
    - Select and send the `Salinity Compensation @ 35ppt` command for saltwater tanks.
    - Verify this setting using the `Salinity Compensation Value` command; the output will include the salinity in `ppt`.
 
+<img width="759" height="927" alt="Screenshot 2026-06-19 191235" src="https://github.com/user-attachments/assets/4a4cca5e-e27d-412c-b3a4-e344916618ba" />
+
 ---
 
 ## [EZO-ORP - Oxidation Reduction Potential](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-orp---oxidation-reduction-potential)
 - [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-orp-ezo)  
 - [Datasheet](https://files.atlas-scientific.com/ORP_EZO_Datasheet.pdf)  
 
+> [!NOTE]
+>- Calibration should be done at least once per year 
+
 ### Calibration Steps
 1. **Single-Point Calibration (225 mV Solution)**:
+   - Take continuous readings until they stabilize.
    - Use the `ORP - Command Select` entity.
    - Select and send the `Calibrate @ 225 mV` command. This will reset previous calibrations.
 2. **Verify Calibration**:
    - Select and send the `Check Calibration` command.
    - Confirm that `sensor.aquapi_XXXXXX_orp_command_result` outputs `1`.
+
+<img width="748" height="754" alt="Screenshot 2026-06-19 191759" src="https://github.com/user-attachments/assets/43f1e792-0585-4b1c-86c2-12660d8d8c38" />
+
 
 ---
 
@@ -184,6 +189,33 @@ title: AquaPi - EC Sensor Calibration
 ```
 
 ---
+
+## [Dallas Temperature](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#temperature-sensor---dallas)
+Calibrating the temperature sensor is optional but can improve accuracy.
+
+### Calibration Materials
+- **Ice water** (use a cup with plenty of ice).
+- **Boiling water** (exercise caution to prevent burns).
+
+### Calibration Steps
+1. **Boiling Water Calibration**:
+   - Place the temperature probe in boiling water.
+   - Wait 1–2 minutes for stabilization.
+   - **Record the temperature**, which should read close to 100°C (adjust for altitude if necessary).
+2. **Freezing Water Calibration**:
+   - Submerge the probe in ice water (ensure good ice coverage).
+   - Position the probe in the middle of the cup, not touching the sides or bottom.
+   - Wait 1–2 minutes for stabilization.
+   - **Record the temperature**, which should read close to 0°C.
+3. **Configure ESPHome Offsets**:
+   - Edit your ESPHome configuration file to adjust the recorded offsets:
+     ```yaml
+     substitutions:
+       cal_0: "Recorded Freezing Temp (e.g., 2.0)"
+       cal_100: "Recorded Boiling Temp (e.g., 97.0)"
+     ```
+   - Restart the AquaPi and compare readings with an analog thermometer.
+
 
 **Need More Help?**  
 - Check the [AquaPi Wiki](https://github.com/TheRealFalseReality/aquapi/wiki) or consult the official [Atlas Scientific Documentation](https://www.atlas-scientific.com/embedded-solutions/embedded-circuits/) for advanced calibration and configuration options.
