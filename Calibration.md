@@ -87,11 +87,12 @@ Calibrating the temperature sensor is optional but can improve accuracy.
 ### Calibration Steps
 1. **Set Output Units**:  
    Use the `DO - Command Select` entity to select `Output Units - All (Default)` and press the "Send Command" button.
-2. **Air Calibration (9.09 mg/L)**:
-   - Select and send the `Calibrate @ DRY` command (in the open air, at sea level). This will reset all previous calibrations.
-3. **Low Calibration (0 mg/L or 0% O₂)**:
+2. **Low Calibration (0 mg/L or 0% O₂)**:
    - Submerge the sensor probe in 0 mg/L solution.
+   - Take continuous  readings until they reach zero. If the readings to not reach zero after four hours, calibrate to zero anyway. 
    - Select and send `Calibrate @ 0%` command for the circuit to recognize the zero-point calibration.
+3. **Air Calibration (9.09 mg/L)**:
+   - Select and send the `Calibrate @ DRY` command (in the open air, at sea level). This will reset all previous calibrations.
 4. **Verify Calibration**:
    - Select and send the `Check Calibration` command.
    - Confirm that `sensor.aquapi_XXXXXX_do_command_result` outputs `2` after both calibration steps.
