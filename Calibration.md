@@ -2,6 +2,8 @@
 
 This guide provides step-by-step instructions to calibrate various AquaPi EZO circuits. Refer to official **[Atlas Scientific Documentation](https://atlas-scientific.com/)** for detailed probe specifications and additional commands.
 
+### Use Official [Atlas Scientific Calibration Solutions](https://atlas-scientific.com/calibration-solutions/) for best results - Link to their store
+
 > [!NOTE]
 >- These instructions assume you are using the Home Assistant UI or the ESPHome Web Server.
 >- Use entities under **AquaPi Device Integrations** in Home Assistant for easier calibration. Calibration commands can be sent using selector entities or the "Actions" feature under **Developer Tools**.
