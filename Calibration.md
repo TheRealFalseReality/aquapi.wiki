@@ -4,6 +4,10 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 
 ### Use Official [Atlas Scientific Calibration Solutions](https://atlas-scientific.com/calibration-solutions/) for best results - Link to their store
 
+> [!Important]
+>- ALWAYS wait for readings to stabilize for any calibration before sending the `calibrate` command. Recommended at least 2 minutes each.
+
+
 > [!NOTE]
 >- These instructions assume you are using the Home Assistant UI or the ESPHome Web Server.
 >- Use entities under **AquaPi Device Integrations** in Home Assistant for easier calibration. Calibration commands can be sent using selector entities or the "Actions" feature under **Developer Tools**.
