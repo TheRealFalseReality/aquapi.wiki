@@ -9,6 +9,7 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 
 
 > [!NOTE]
+>- ***If you can't see any entities mentioned, they may be "Disabled by Default". Click on "+X disabled entities" in the device's entity list to bring up that entities' menu, and toggle "Enable".***
 >- These instructions assume you are using the Home Assistant UI or the ESPHome Web Server.
 >- Use entities under **AquaPi Device Integrations** in Home Assistant for easier calibration. Calibration commands can be sent using selector entities or the "Actions" feature under **Developer Tools**.
 >- Proper probe handling is critical: Always rinse each probe with RO or distilled water after use, shake gently to remove air bubbles, and allow readings to stabilize for at least 30 seconds prior to calibration.
