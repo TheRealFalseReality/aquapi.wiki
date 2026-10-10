@@ -16,6 +16,9 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 >- Check that the white connector is securely attached to EZO circuits, as loose connections can prevent detection.
 >- Consider adding **custom cards** (see example at the end) for easy access to relevant calibration entities in Home Assistant.
 
+> [!TIP]
+>- Alternatively, you can visit the Datasheet for all of the EZO circuits, and use the relevant `action` in Home Assistant, `AQUAPI_PARAMETER_custom_command` to send a custom command, based on the commands given in the datasheet. For example, `aquapi_XXXXXX_ph_custom_command` with value `command: Find` will blink the LED and some will return results that can be viewed in the AquaPi's log.
+
 ---
 
 ## [EZO-EC - Conductivity](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-ec---conductivity)
@@ -23,6 +26,7 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 - [Datasheet](https://files.atlas-scientific.com/EC_EZO_Datasheet.pdf)  
 > [!NOTE]
 >- **Never do a blind calibration!** Issuing a calibration command before the readings stabilize will result in drifting readings.
+
 
 ### Calibration Steps
 1. **Set Output Units**:  
