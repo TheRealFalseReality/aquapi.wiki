@@ -41,7 +41,7 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
    Select and send the `Calibrate @ HIGH = 80000` command. Readings will update after this step.
 5. **Verify Calibration**:   
    Select `Check Calibration`. Confirm that `sensor.aquapi_XXXXXX_ec_command_result` outputs `2` if both points are calibrated.
-6. **TDS Value Adjustment (Recommended)**:  
+6. **TDS Value Adjustment (Recommended for Saltwater environments)**:  
    Select and send `Set TDS Value to NaCl - 0.48` for more accurate results when measuring Total Dissolved Solids.
 
 <img width="741" height="962" alt="Screenshot 2026-06-19 192106" src="https://github.com/user-attachments/assets/429bc6c5-69bf-49cf-bb8c-d99991ae2547" />
