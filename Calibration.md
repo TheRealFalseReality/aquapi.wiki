@@ -109,6 +109,15 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 
 <img width="759" height="927" alt="Screenshot 2026-06-19 191235" src="https://github.com/user-attachments/assets/4a4cca5e-e27d-412c-b3a4-e344916618ba" />
 
+### Recondition the Probe
+
+## Mini
+<img width="984" height="758" alt="Screenshot 2026-10-12 173454" src="https://github.com/user-attachments/assets/17af887a-a899-43bd-b420-bd7094703e81" />
+
+## Lab Grade
+<img width="741" height="939" alt="Screenshot 2026-10-12 173644" src="https://github.com/user-attachments/assets/cefb0151-a084-4b3c-97d2-b5fc368ea937" />
+
+
 ---
 
 ## [EZO-ORP - Oxidation Reduction Potential](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-orp---oxidation-reduction-potential)
@@ -220,6 +229,9 @@ Calibrating the temperature sensor is optional but can improve accuracy.
        cal_100: "Recorded Boiling Temp (e.g., 97.0)"
      ```
    - Restart the AquaPi and compare readings with an analog thermometer.
+
+### Probe Cleaning
+<img width="746" height="415" alt="Screenshot 2026-10-12 173830" src="https://github.com/user-attachments/assets/8b844d8d-f83f-42c2-956d-5efa4dcc32b7" />
 
 
 **Need More Help?**  
