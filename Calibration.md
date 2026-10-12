@@ -21,6 +21,7 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 
 ---
 
+
 ## [EZO-EC - Conductivity](https://github.com/TheRealFalseReality/aquapi/wiki/Additional-Information,-Sensors-&-Commands-and-Add%E2%80%90ons#ezo-ec---conductivity)
 - [Store Link](https://www.capitalcityaquatics.com/store/p/aquapi-ec-ezo)  
 - [Datasheet](https://files.atlas-scientific.com/EC_EZO_Datasheet.pdf)  
@@ -117,6 +118,8 @@ This guide provides step-by-step instructions to calibrate various AquaPi EZO ci
 ## Lab Grade
 <img width="741" height="939" alt="Screenshot 2026-10-12 173644" src="https://github.com/user-attachments/assets/cefb0151-a084-4b3c-97d2-b5fc368ea937" />
 
+## Probe Cleaning
+<img width="746" height="415" alt="Screenshot 2026-10-12 173830" src="https://github.com/user-attachments/assets/8b844d8d-f83f-42c2-956d-5efa4dcc32b7" />
 
 ---
 
@@ -230,8 +233,6 @@ Calibrating the temperature sensor is optional but can improve accuracy.
      ```
    - Restart the AquaPi and compare readings with an analog thermometer.
 
-### Probe Cleaning
-<img width="746" height="415" alt="Screenshot 2026-10-12 173830" src="https://github.com/user-attachments/assets/8b844d8d-f83f-42c2-956d-5efa4dcc32b7" />
 
 
 **Need More Help?**  
